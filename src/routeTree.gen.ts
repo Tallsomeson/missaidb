@@ -10,33 +10,68 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DemoHandoffRouteImport } from './routes/demo/handoff'
+import { Route as DemoInspectorRouteImport } from './routes/demo/inspector'
+import { Route as DemoCasesAuroraRouteImport } from './routes/demo/cases/aurora'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DemoHandoffRoute = DemoHandoffRouteImport.update({
+  id: '/demo/handoff',
+  path: '/demo/handoff',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoInspectorRoute = DemoInspectorRouteImport.update({
+  id: '/demo/inspector',
+  path: '/demo/inspector',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoCasesAuroraRoute = DemoCasesAuroraRouteImport.update({
+  id: '/demo/cases/aurora',
+  path: '/demo/cases/aurora',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/demo/handoff': typeof DemoHandoffRoute
+  '/demo/inspector': typeof DemoInspectorRoute
+  '/demo/cases/aurora': typeof DemoCasesAuroraRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/demo/handoff': typeof DemoHandoffRoute
+  '/demo/inspector': typeof DemoInspectorRoute
+  '/demo/cases/aurora': typeof DemoCasesAuroraRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/demo/handoff': typeof DemoHandoffRoute
+  '/demo/inspector': typeof DemoInspectorRoute
+  '/demo/cases/aurora': typeof DemoCasesAuroraRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/demo/handoff' | '/demo/inspector' | '/demo/cases/aurora'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/demo/handoff' | '/demo/inspector' | '/demo/cases/aurora'
+  id:
+    | '__root__'
+    | '/'
+    | '/demo/handoff'
+    | '/demo/inspector'
+    | '/demo/cases/aurora'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  DemoHandoffRoute: typeof DemoHandoffRoute
+  DemoInspectorRoute: typeof DemoInspectorRoute
+  DemoCasesAuroraRoute: typeof DemoCasesAuroraRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +83,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/demo/handoff': {
+      id: '/demo/handoff'
+      path: '/demo/handoff'
+      fullPath: '/demo/handoff'
+      preLoaderRoute: typeof DemoHandoffRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/inspector': {
+      id: '/demo/inspector'
+      path: '/demo/inspector'
+      fullPath: '/demo/inspector'
+      preLoaderRoute: typeof DemoInspectorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/cases/aurora': {
+      id: '/demo/cases/aurora'
+      path: '/demo/cases/aurora'
+      fullPath: '/demo/cases/aurora'
+      preLoaderRoute: typeof DemoCasesAuroraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  DemoHandoffRoute: DemoHandoffRoute,
+  DemoInspectorRoute: DemoInspectorRoute,
+  DemoCasesAuroraRoute: DemoCasesAuroraRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
