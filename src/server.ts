@@ -9,6 +9,36 @@ type ServerEntry = {
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
 
+async function serveNativeDemo(request: Request, env: unknown) {
+  const configuredOrigin =
+    (env as { MISSAI_NATIVE_ORIGIN?: string } | undefined)?.MISSAI_NATIVE_ORIGIN ??
+    process.env["MISSAI_NATIVE_ORIGIN"];
+  if (!configuredOrigin) return null;
+
+  const path = new URL(request.url);
+  const isNativeAsset = path.pathname === "/assets/app.js" || path.pathname === "/assets/styles.css";
+  const isNativeApi = path.pathname.startsWith("/api/cases") ||
+    path.pathname === "/api/health" || path.pathname === "/api/meta/queries" ||
+    path.pathname === "/api/handoff/relate";
+  if (path.pathname !== "/" && !isNativeAsset && !isNativeApi) return null;
+
+  const origin = new URL(configuredOrigin);
+  const headers = new Headers();
+  const contentType = request.headers.get("content-type");
+  if (contentType) headers.set("content-type", contentType);
+  // The browser talks to this origin. Only this proxy contacts the configured service.
+  const response = await fetch(new URL(path.pathname + path.search, origin), {
+    method: request.method,
+    headers,
+    body: request.method === "GET" || request.method === "HEAD" ? null : await request.arrayBuffer(),
+    redirect: "error",
+  });
+  const responseHeaders = new Headers(response.headers);
+  responseHeaders.delete("content-encoding");
+  responseHeaders.delete("content-length");
+  return new Response(response.body, { status: response.status, headers: responseHeaders });
+}
+
 async function getServerEntry(): Promise<ServerEntry> {
   if (!serverEntryPromise) {
     serverEntryPromise = import("@tanstack/react-start/server-entry").then(
@@ -50,6 +80,8 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const nativeDemo = await serveNativeDemo(request, env);
+      if (nativeDemo) return nativeDemo;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);

@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, GitBranch } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { GitBranch } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -32,12 +32,6 @@ function DemoPage() {
             </video>
             <figcaption className="mt-3 text-sm text-[#44515c]">70-second screen recording of the native Python app running locally with Relate.</figcaption>
           </figure>
-          <Link to="/demo/cases/aurora" className="mt-7 inline-flex items-center gap-2 rounded-md bg-[#18232c] px-4 py-3 text-sm font-semibold text-white hover:bg-[#33424e]">
-            Open interactive preview <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
-          <p className="mt-3 text-sm text-[#44515c]">
-            The interactive preview uses browser storage and a smaller Aurora sample.
-          </p>
           <details className="mt-6 border-t border-[#18232c]/20 pt-4">
             <summary className="cursor-pointer font-semibold">Run the 12-case native app locally</summary>
             <p className="mt-3 text-sm text-[#44515c]">
