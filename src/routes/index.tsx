@@ -34,6 +34,12 @@ function DemoPage() {
             </video>
             <figcaption className="mt-3 text-sm text-[#44515c]">45-second captioned walkthrough of the 12-case app running on native Relate.</figcaption>
           </figure>
+          <a
+            href="https://github.com/Tallsomeson/missaidb#run-the-native-app"
+            className="mt-7 inline-flex rounded-md bg-[#18232c] px-4 py-3 text-sm font-semibold text-white hover:bg-[#33424e]"
+          >
+            Try the demo locally · GitHub
+          </a>
           <details className="mt-6 border-t border-[#18232c]/20 pt-4">
             <summary className="cursor-pointer font-semibold">Run the 12-case native app locally</summary>
             <p className="mt-3 text-sm text-[#44515c]">
