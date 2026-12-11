@@ -20,6 +20,7 @@ dist-ssr
 .wrangler/
 .dev.vars
 /data/*.rl*
+/MISSAI_TRACEGRAPH_RELATE_HACKATHON_MVP_BUILD_BIBLE_v1.0/
 
 # Editor directories and files
 .vscode/*

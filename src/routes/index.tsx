@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
 });
 
 function DemoPage() {
-  const demoVideo = "/demo-assets/missai-native-demo.webm?v=45-second";
+  const demoVideo = "/demo-assets/missai-native-demo.webm?v=trimmed";
 
   return (
     <main className="min-h-screen bg-[#f1efe9] text-[#18232c]">
