@@ -12,6 +12,8 @@ export const Route = createFileRoute("/")({
 });
 
 function DemoPage() {
+  const demoVideo = "/demo-assets/missai-native-demo.webm?v=45-second";
+
   return (
     <main className="min-h-screen bg-[#f1efe9] text-[#18232c]">
       <div className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-16">
@@ -27,10 +29,10 @@ function DemoPage() {
           </p>
           <figure className="mt-8">
             <video controls playsInline preload="none" poster="/demo-assets/aurora-desktop.jpg" className="aspect-video w-full rounded-lg bg-[#18232c]" aria-label="Silent walkthrough of the native Relate app">
-              <source src="/demo-assets/missai-native-demo.webm" type="video/webm" />
-              <a href="/demo-assets/missai-native-demo.webm">Download the demo video</a>
+              <source src={demoVideo} type="video/webm" />
+              <a href={demoVideo}>Download the demo video</a>
             </video>
-            <figcaption className="mt-3 text-sm text-[#44515c]">70-second screen recording of the native Python app running locally with Relate.</figcaption>
+            <figcaption className="mt-3 text-sm text-[#44515c]">45-second captioned walkthrough of the 12-case app running on native Relate.</figcaption>
           </figure>
           <details className="mt-6 border-t border-[#18232c]/20 pt-4">
             <summary className="cursor-pointer font-semibold">Run the 12-case native app locally</summary>
