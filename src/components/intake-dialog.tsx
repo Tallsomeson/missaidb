@@ -4,21 +4,30 @@ import { useState, type FormEvent } from "react";
 
 import type { IntakeInput } from "@/lib/case-logic";
 
-export function IntakeDialog({ open, onOpenChange, onAdd }: { open: boolean; onOpenChange: (open: boolean) => void; onAdd: (input: IntakeInput) => void }) {
+export function IntakeDialog({ open, onOpenChange, onAdd }: { open: boolean; onOpenChange: (open: boolean) => void; onAdd: (input: IntakeInput) => Promise<void> }) {
   const [description, setDescription] = useState("A synthetic harbor report describes a later observation near the south pier.");
   const [observedAt, setObservedAt] = useState("2026-11-18T20:00");
   const [place, setPlace] = useState("South Pier");
   const [sourceLocator, setSourceLocator] = useState("synthetic://source/south-pier");
   const [error, setError] = useState("");
+  const [pending, setPending] = useState(false);
 
-  function submit(event: FormEvent<HTMLFormElement>) {
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!description.trim() || !place.trim() || !sourceLocator.trim() || !observedAt) {
       setError("Complete every field to create a fully connected observation.");
       return;
     }
-    onAdd({ description, observedAt, place, sourceLocator });
-    onOpenChange(false);
+    setError("");
+    setPending(true);
+    try {
+      await onAdd({ description, observedAt, place, sourceLocator });
+      onOpenChange(false);
+    } catch (error) {
+      setError(error instanceof Error ? error.message : "Could not add the observation.");
+    } finally {
+      setPending(false);
+    }
   }
 
   return (
@@ -64,7 +73,7 @@ export function IntakeDialog({ open, onOpenChange, onAdd }: { open: boolean; onO
             </div>
             <div className="flex justify-end gap-3 border-t bg-muted/40 p-5">
               <Dialog.Close type="button" className="button-secondary">Cancel</Dialog.Close>
-              <button type="submit" className="button-primary"><Sparkles className="size-4" />Run deterministic intake</button>
+              <button type="submit" disabled={pending} className="button-primary"><Sparkles className="size-4" />{pending ? "Saving…" : "Add synthetic observation"}</button>
             </div>
           </form>
         </Dialog.Content>

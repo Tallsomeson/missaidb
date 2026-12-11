@@ -27,7 +27,7 @@ function GraphPreview() {
             <span className="data-label">Case Aurora</span>
             <p className="mt-1 text-sm font-semibold">Evidence provenance</p>
           </div>
-          <span className="status-badge status-reviewed">Store saved</span>
+          <span className="status-badge status-system">Sample graph</span>
         </div>
         <div className="graph-canvas relative h-[360px] overflow-hidden sm:h-[400px]">
           <svg className="absolute inset-0 size-full" viewBox="0 0 600 400" fill="none" aria-hidden="true">
@@ -69,7 +69,7 @@ function GraphPreview() {
       </div>
       <div className="panel-flat absolute -right-3 -bottom-6 hidden items-center gap-3 px-4 py-3 shadow-float sm:flex">
         <Database className="size-4 text-primary" />
-        <div><p className="data-label">Persistent case</p><p className="mt-1 mono text-[10px]">missai-demo.rl</p></div>
+        <div><p className="data-label">Case preview</p><p className="mt-1 mono text-[10px]">Case Aurora</p></div>
       </div>
     </div>
   );

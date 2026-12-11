@@ -56,6 +56,7 @@ LIMIT 100`,
     cypher: `MATCH (c:Case {id: $caseId})-[:HAS_OBSERVATION]->(o:Observation)
 MATCH (claim:Claim)-[:ABOUT]->(o)
 OPTIONAL MATCH (claim)-[:CONTRADICTS]->(other:Claim)
+WITH claim, o, other
 WHERE claim.status IN ['unreviewed', 'disputed'] OR other IS NOT NULL
 RETURN claim.id AS claim, claim.text AS text, claim.status AS status,
        o.id AS observation, collect(DISTINCT other.id) AS contradicts
@@ -337,8 +338,9 @@ export function getEvidencePath(graph: CaseGraph, observationId: string) {
 }
 
 export function getGraphCounts(graph: CaseGraph) {
-  const nodes = 2 + graph.observations.length + graph.evidence.length + graph.sources.length + graph.claims.length + graph.agentRuns.length + graph.reviews.length;
-  const relationships = 1 + graph.observations.length * 3 + graph.evidence.length + graph.sources.filter((source) => source.repostedFrom).length + graph.claims.length * 2 + graph.claims.reduce((sum, claim) => sum + claim.contradictsIds.length, 0) + graph.agentRuns.reduce((sum, run) => sum + run.readEvidenceIds.length + run.proposedClaimIds.length, 0) + graph.reviews.length;
+  const places = new Set(graph.observations.map(({ place }) => place)).size;
+  const nodes = 2 + places + graph.observations.length + graph.evidence.length + graph.sources.length + graph.claims.length + graph.agentRuns.length + graph.reviews.length;
+  const relationships = 1 + graph.observations.length * 4 + graph.evidence.length + graph.sources.filter((source) => source.repostedFrom).length + graph.claims.reduce((sum, claim) => sum + 1 + claim.evidenceIds.length + claim.contradictsIds.length, 0) + graph.agentRuns.reduce((sum, run) => sum + run.readEvidenceIds.length + run.proposedClaimIds.length, 0) + graph.reviews.length;
   return { nodes, relationships };
 }
 

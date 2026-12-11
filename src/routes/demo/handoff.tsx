@@ -3,7 +3,7 @@ import { ArrowLeft, Check, CheckCircle2, Download, FileJson, FolderOpen, Refresh
 import { useRef, useState, type ChangeEvent } from "react";
 
 import { AppShell } from "@/components/app-shell";
-import { useCaseStore } from "@/hooks/use-case-store";
+import { useCaseStore, usesRelate } from "@/hooks/use-case-store";
 import { serializeCase, verifyPersistedCase } from "@/lib/case-persistence";
 
 export const Route = createFileRoute("/demo/handoff")({
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/demo/handoff")({
 type Verification = ReturnType<typeof verifyPersistedCase>;
 
 function Handoff() {
-  const { graph, saveState, savedAt, reopenCase, importCase, resetCase } = useCaseStore();
+  const { graph, storageReady, saveState, savedAt, reopenCase, importCase, resetCase } = useCaseStore();
   const [verification, setVerification] = useState<Verification | null>(null);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -36,8 +36,10 @@ function Handoff() {
     const anchor = document.createElement("a");
     anchor.href = url;
     anchor.download = "missai-aurora-case.json";
+    document.body.append(anchor);
     anchor.click();
-    URL.revokeObjectURL(url);
+    anchor.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
     setMessage("Portable Case Aurora JSON exported with observations, provenance, agent runs, and reviews.");
     setError("");
   }
@@ -46,7 +48,7 @@ function Handoff() {
     const file = event.target.files?.[0];
     if (!file) return;
     try {
-      const imported = importCase(await file.text());
+      const imported = await importCase(await file.text());
       setVerification(null);
       setMessage(`${file.name} opened successfully: ${imported.observations.length} observations and ${imported.reviews.length} reviews.`);
       setError("");
@@ -78,12 +80,12 @@ function Handoff() {
         <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
           <div className="space-y-6">
             <section className="panel overflow-hidden">
-              <div className="border-b p-5 sm:p-6"><span className="eyebrow">Restart-persistence test</span><h2 className="mt-3 text-xl font-semibold tracking-[-0.03em]">Reopen the saved browser snapshot</h2><p className="mt-2 text-sm leading-6 text-muted-foreground">Compare restored observation and review IDs with the current case, then inspect the provenance count.</p></div>
+              <div className="border-b p-5 sm:p-6"><span className="eyebrow">Persistence check</span><h2 className="mt-3 text-xl font-semibold tracking-[-0.03em]">Reopen the saved {usesRelate ? "Relate case" : "browser snapshot"}</h2><p className="mt-2 text-sm leading-6 text-muted-foreground">Compare the complete saved graph with the current case, including evidence links, claims, and review notes.</p></div>
               <div className="grid sm:grid-cols-3">
                 {[
                   { step: "01", title: "Save current state", detail: `${graph.observations.length} observations · ${graph.reviews.length} reviews`, complete: saveState === "saved" },
                   { step: "02", title: "Reopen the store", detail: "Read the last local snapshot back into the case.", complete: verification !== null },
-                  { step: "03", title: "Verify the context", detail: "Compare IDs and evidence paths.", complete: verification?.passed ?? false },
+                  { step: "03", title: "Verify the context", detail: "Compare records, evidence links, and review decisions.", complete: verification?.passed ?? false },
                 ].map((item) => (
                   <div key={item.step} className="border-b p-5 last:border-b-0 sm:border-r sm:border-b-0 sm:last:border-r-0">
                     <div className="flex items-center justify-between"><span className="mono text-xs text-primary">{item.step}</span><span className={`flex size-6 items-center justify-center rounded-full ${item.complete ? "bg-success text-success-foreground" : "bg-muted text-muted-foreground"}`}>{item.complete ? <Check className="size-3.5" /> : <span className="size-1.5 rounded-full bg-current" />}</span></div>
@@ -97,13 +99,14 @@ function Handoff() {
                 <button
                   type="button"
                   className="button-primary"
-                  onClick={() => {
+                  disabled={!storageReady}
+                  onClick={async () => {
                     try {
-                      const reopened = reopenCase();
-                      if (!reopened) throw new Error("No saved browser snapshot was found yet.");
+                      const reopened = await reopenCase();
+                      if (!reopened) throw new Error("No saved case snapshot was found yet.");
                       const result = verifyPersistedCase(reopened, graph);
                       setVerification(result);
-                      setMessage(result.passed ? "Reopen check passed. Observation IDs and review IDs are unchanged." : "The saved snapshot differs from the current case. Export or review it before continuing.");
+                      setMessage(result.passed ? "Reopen check passed. The complete case matches." : "The saved snapshot differs from the current case. Export or review it before continuing.");
                       setError("");
                     } catch (cause) {
                       setError(cause instanceof Error ? cause.message : "The case could not be reopened.");
@@ -152,9 +155,9 @@ function Handoff() {
             <section className="panel p-5">
               <span className="flex size-10 items-center justify-center rounded-xl bg-accent text-primary"><FileJson className="size-5" /></span>
               <h2 className="mt-5 text-lg font-semibold tracking-[-0.025em]">Portable case capsule</h2>
-              <p className="mt-2 text-xs leading-5 text-muted-foreground">Export the complete browser-demo snapshot as readable JSON. Another reviewer can reopen it here without an API key.</p>
-              <button type="button" className="button-primary mt-5 w-full" onClick={exportCase}><Download className="size-4" />Export case JSON</button>
-              <button type="button" className="button-secondary mt-3 w-full" onClick={() => fileInput.current?.click()}><FolderOpen className="size-4" />Import a case export</button>
+              <p className="mt-2 text-xs leading-5 text-muted-foreground">Export the complete case as readable JSON. A reviewer can import it into their workspace.</p>
+              <button type="button" disabled={!storageReady || saveState !== "saved"} className="button-primary mt-5 w-full" onClick={exportCase}><Download className="size-4" />Export case JSON</button>
+              <button type="button" disabled={!storageReady} className="button-secondary mt-3 w-full" onClick={() => fileInput.current?.click()}><FolderOpen className="size-4" />Import a case export</button>
               <input ref={fileInput} type="file" accept="application/json,.json" className="sr-only" onChange={importFromFile} aria-label="Import a Case Aurora JSON file" />
             </section>
 
@@ -162,11 +165,11 @@ function Handoff() {
               <span className="eyebrow"><ShieldCheck className="size-3.5" />Verification boundary</span>
               <h2 className="mt-3 text-sm font-semibold">What this demonstrates</h2>
               <ul className="mt-4 space-y-3 text-xs leading-5 text-muted-foreground">
-                <li className="flex gap-2"><Check className="mt-1 size-3.5 shrink-0 text-success-foreground" />Browser persistence across reloads</li>
+                <li className="flex gap-2"><Check className="mt-1 size-3.5 shrink-0 text-success-foreground" />{usesRelate ? "Persistent local Relate file" : "Browser persistence across reloads"}</li>
                 <li className="flex gap-2"><Check className="mt-1 size-3.5 shrink-0 text-success-foreground" />Portable, human-readable case exports</li>
                 <li className="flex gap-2"><Check className="mt-1 size-3.5 shrink-0 text-success-foreground" />Review and provenance ID integrity</li>
               </ul>
-              <p className="mt-5 border-t pt-4 text-[11px] leading-5 text-muted-foreground">The hosted demo does not write a real <span className="mono">.rl</span> file. Single-file Relate persistence remains the local integration target.</p>
+              <p className="mt-5 border-t pt-4 text-[11px] leading-5 text-muted-foreground">{usesRelate ? "The inspector can query the same Relate file with Cypher." : "The hosted preview stores this case in your browser. Run the local Relate mode for a portable database file."}</p>
             </section>
 
             <section className="rounded-xl border border-destructive/20 bg-destructive/5 p-5">
@@ -175,16 +178,22 @@ function Handoff() {
               <button
                 type="button"
                 className="mt-4 inline-flex items-center gap-2 rounded-lg border border-destructive/25 bg-card px-3 py-2 text-xs font-semibold text-destructive hover:bg-destructive hover:text-destructive-foreground"
-                onClick={() => {
+                disabled={!storageReady}
+                onClick={async () => {
                   if (!resetArmed) {
                     setResetArmed(true);
                     return;
                   }
-                  resetCase();
-                  setResetArmed(false);
-                  setVerification(null);
-                  setMessage("Case Aurora was restored to its original synthetic fixture.");
-                  setError("");
+                  try {
+                    await resetCase();
+                    setResetArmed(false);
+                    setVerification(null);
+                    setMessage("Case Aurora was restored to its original synthetic fixture.");
+                    setError("");
+                  } catch (error) {
+                    setMessage("");
+                    setError(error instanceof Error ? error.message : "Could not reset the case.");
+                  }
                 }}
               >
                 <RotateCcw className="size-3.5" />{resetArmed ? "Click again to confirm reset" : "Reset synthetic case"}

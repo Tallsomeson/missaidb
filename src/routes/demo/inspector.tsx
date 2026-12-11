@@ -5,8 +5,8 @@ import { useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { CaseGraphView } from "@/components/case-graph";
 import { QueryResultPanel } from "@/components/query-result";
-import { useCaseStore } from "@/hooks/use-case-store";
-import { getGraphCounts, QUERIES, runCaseQuery, type QueryId } from "@/lib/case-logic";
+import { useCaseQuery, useCaseStore, usesRelate } from "@/hooks/use-case-store";
+import { getGraphCounts, QUERIES, type QueryId } from "@/lib/case-logic";
 import { DEMO_STORE_PATH, RELATE_TARGET_PATH } from "@/lib/case-persistence";
 
 export const Route = createFileRoute("/demo/inspector")({
@@ -24,16 +24,17 @@ export const Route = createFileRoute("/demo/inspector")({
 });
 
 const QUERY_ORDER: QueryId[] = ["timeline", "provenance", "shared-sources", "contradictions", "agent-audit"];
-const INSPECTION_COMMAND = "relate inspect data/missai-demo.rl --read-only";
+const INSPECTION_COMMAND = 'relate --database ./data/missai-demo.rl --read-only "MATCH (n) RETURN labels(n) AS labels, count(*) AS total"';
 
 function GraphInspector() {
-  const { graph, saveState, reopenCase } = useCaseStore();
+  const { graph, storageReady, saveState, reopenCase } = useCaseStore();
   const [selectedQuery, setSelectedQuery] = useState<QueryId>("shared-sources");
   const [selectedNodeId, setSelectedNodeId] = useState("O-004");
   const [copied, setCopied] = useState(false);
   const [reopened, setReopened] = useState(false);
   const counts = getGraphCounts(graph);
-  const result = runCaseQuery(graph, selectedQuery);
+  const [reopenError, setReopenError] = useState("");
+  const { result, message } = useCaseQuery(graph, selectedQuery, storageReady);
 
   async function copyCommand() {
     await navigator.clipboard.writeText(INSPECTION_COMMAND);
@@ -56,10 +57,10 @@ function GraphInspector() {
         <section className="mt-9 grid gap-4 sm:grid-cols-2 xl:grid-cols-4" aria-label="Store summary">
           <div className="panel p-5 sm:col-span-2">
             <div className="flex items-start justify-between gap-4">
-              <div><span className="data-label">Current browser store</span><p className="mt-3 break-all mono text-xs font-medium">{DEMO_STORE_PATH}</p></div>
-              <span className="status-badge status-reviewed">{saveState === "saved" ? "Persistent" : "Opening"}</span>
+              <div><span className="data-label">{usesRelate ? "Local Relate store" : "Current browser store"}</span><p className="mt-3 break-all mono text-xs font-medium">{usesRelate ? RELATE_TARGET_PATH : DEMO_STORE_PATH}</p></div>
+              <span className="status-badge status-reviewed">{saveState === "saved" ? "Persistent" : saveState === "loading" ? "Opening" : "Unavailable"}</span>
             </div>
-            <div className="mt-5 flex items-center gap-2 border-t pt-4 text-[11px] text-muted-foreground"><HardDrive className="size-3.5" />Relate target in a local project: <span className="mono text-foreground">{RELATE_TARGET_PATH}</span></div>
+            <div className="mt-5 flex items-center gap-2 border-t pt-4 text-[11px] text-muted-foreground"><HardDrive className="size-3.5" />{usesRelate ? "Embedded Relate engine" : "Browser preview engine"}</div>
           </div>
           <div className="panel p-5">
             <span className="data-label">Graph nodes</span>
@@ -75,7 +76,7 @@ function GraphInspector() {
 
         <div className="mt-6 flex items-start gap-3 rounded-xl border border-info-foreground/20 bg-info p-4 text-xs leading-5 text-info-foreground">
           <FileKey2 className="mt-0.5 size-4 shrink-0" />
-          <p><strong className="font-semibold">Preview transparency:</strong> this page runs equivalent graph operations against the local synthetic case. The Cypher and CLI command show the intended Relate inspection boundary; no live Relate engine is connected to this hosted preview.</p>
+          <p>{usesRelate ? "The rows below come from Cypher executed by the local Relate engine." : "The preview computes equivalent query rows from the browser snapshot."}</p>
         </div>
 
         <section className="mt-6 grid items-start gap-6 xl:grid-cols-[330px_minmax(0,1fr)]">
@@ -104,18 +105,24 @@ function GraphInspector() {
                 <button
                   type="button"
                   className="button-secondary mt-4 w-full"
-                  onClick={() => {
-                    const reopenedGraph = reopenCase();
-                    setReopened(Boolean(reopenedGraph));
+                  onClick={async () => {
+                    setReopenError("");
+                    try {
+                      setReopened(Boolean(await reopenCase()));
+                    } catch {
+                      setReopened(false);
+                      setReopenError("Could not reopen the case store.");
+                    }
                   }}
                 >
-                  <Database className="size-4" />{reopened ? "Snapshot reopened" : "Reopen browser snapshot"}
+                  <Database className="size-4" />{reopened ? "Snapshot reopened" : "Reopen saved case"}
                 </button>
                 {reopened ? <p className="mt-3 text-center text-[11px] text-success-foreground">{graph.observations.length} observations and {graph.reviews.length} reviews restored.</p> : null}
+                {reopenError ? <p role="alert" className="mt-3 text-sm text-destructive">{reopenError}</p> : null}
               </div>
             </div>
           </div>
-          <div className="min-w-0"><QueryResultPanel result={result} /></div>
+          <div className="min-w-0">{result ? <QueryResultPanel result={result} /> : <p role="status">{message}</p>}</div>
         </section>
 
         <div className="mt-6">

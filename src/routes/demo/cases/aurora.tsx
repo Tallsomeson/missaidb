@@ -12,6 +12,7 @@ import {
   Inbox,
   MapPin,
   Play,
+  Search,
   ShieldCheck,
   X,
 } from "lucide-react";
@@ -23,8 +24,8 @@ import { IntakeDialog } from "@/components/intake-dialog";
 import { QueryResultPanel } from "@/components/query-result";
 import { ReviewDrawer } from "@/components/review-drawer";
 import { StatusBadge } from "@/components/status-badge";
-import { useCaseStore } from "@/hooks/use-case-store";
-import { runCaseQuery, type QueryId } from "@/lib/case-logic";
+import { useCaseQuery, useCaseStore, usesRelate } from "@/hooks/use-case-store";
+import type { QueryId } from "@/lib/case-logic";
 
 export const Route = createFileRoute("/demo/cases/aurora")({
   head: () => ({
@@ -51,12 +52,24 @@ function timeLabel(value: string) {
 }
 
 function CaseWorkspace() {
-  const { graph, saveState, savedAt, addObservation, reviewClaim } = useCaseStore();
+  const { graph, storageReady, saveState, savedAt, addObservation, reviewClaim } = useCaseStore();
   const [selectedNodeId, setSelectedNodeId] = useState("O-001");
   const [activeQuery, setActiveQuery] = useState<QueryId | null>(null);
   const [reviewClaimId, setReviewClaimId] = useState<string | null>(null);
   const [intakeOpen, setIntakeOpen] = useState(false);
   const [confirmation, setConfirmation] = useState("");
+  const [search, setSearch] = useState("");
+
+  const searchTerms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const matches = searchTerms.length ? graph.observations.flatMap((observation) => {
+    const evidence = graph.evidence.find((item) => item.id === observation.evidenceId);
+    const source = graph.sources.find((item) => item.id === evidence?.sourceId);
+    const searchableText = [observation.id, observation.description, observation.place,
+      observation.observedAt, evidence?.id, evidence?.mediaType, evidence?.locator,
+      source?.id, source?.kind, source?.locator, source?.repostedFrom].join(" ").toLowerCase();
+
+    return searchTerms.every((term) => searchableText.includes(term)) ? [{ observation, source }] : [];
+  }) : [];
 
   const unreviewed = graph.claims.filter((claim) => claim.status === "unreviewed").length;
   const selectedClaim = graph.claims.find((claim) => claim.id === selectedNodeId);
@@ -72,7 +85,7 @@ function CaseWorkspace() {
   const selectedSource = selectedEvidence ? graph.sources.find((source) => source.id === selectedEvidence.sourceId) : undefined;
   const selectedOrigin = selectedSource?.repostedFrom ? graph.sources.find((source) => source.id === selectedSource.repostedFrom) : selectedSource;
   const selectedObservationClaim = selectedObservation ? graph.claims.find((claim) => claim.observationId === selectedObservation.id) : undefined;
-  const queryResult = activeQuery ? runCaseQuery(graph, activeQuery) : null;
+  const { result: queryResult, message: queryMessage } = useCaseQuery(graph, activeQuery, storageReady);
 
   function selectNode(id: string) {
     setSelectedNodeId(id);
@@ -105,6 +118,35 @@ function CaseWorkspace() {
           </div>
         ) : null}
 
+        <section className="panel mt-6 p-5" aria-labelledby="case-search-title">
+          <h2 id="case-search-title" className="text-lg font-semibold">Search this case</h2>
+          <p id="case-search-help" className="mt-2 text-sm text-muted-foreground">Search the reports already in Case Aurora, or add a synthetic observation to make it searchable here.</p>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <label className="flex min-w-0 flex-1 items-center gap-2 rounded-lg border bg-background px-3 focus-within:ring-2 focus-within:ring-ring" htmlFor="case-search">
+              <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+              <span className="sr-only">Search reports by keyword, place, or ID</span>
+              <input id="case-search" type="search" value={search} onChange={(event) => setSearch(event.target.value)} aria-describedby="case-search-help" placeholder="Try North Terminal, E-003, or S-001" className="min-w-0 flex-1 bg-transparent py-2.5 text-sm outline-none" />
+            </label>
+            <a href="#guided-questions" className="button-secondary">Try a guided question</a>
+          </div>
+          {searchTerms.length > 0 && (
+            <div className="mt-4">
+              <p role="status" className="text-sm text-muted-foreground">{matches.length === 0 ? "No matching reports. Try a shorter keyword or a different place or ID." : `${matches.length} ${matches.length === 1 ? "matching report" : "matching reports"}. Open a report to inspect its evidence and source.`}</p>
+              {matches.length > 0 && <ul className="mt-2 divide-y rounded-lg border">
+                {matches.map(({ observation, source }) => (
+                  <li key={observation.id}>
+                    <a href="#selected-evidence" onClick={() => selectNode(observation.id)} className="block px-3 py-2.5 text-sm hover:bg-muted">
+                      <span className="font-semibold">{observation.id} · {observation.place}</span>
+                      <span className="ml-2 text-xs text-muted-foreground">{observation.evidenceId}{source ? ` · ${source.id}` : ""}</span>
+                      <span className="mt-1 block text-xs text-muted-foreground">{observation.description}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>}
+            </div>
+          )}
+        </section>
+
         <section className="mt-7 grid grid-cols-2 overflow-hidden rounded-xl border bg-card shadow-panel sm:grid-cols-3 xl:grid-cols-6" aria-label="Case summary">
           {[
             ["Observations", graph.observations.length.toString().padStart(2, "0")],
@@ -121,7 +163,7 @@ function CaseWorkspace() {
           <div className="col-span-2 flex items-center gap-3 px-4 py-4 sm:col-span-1">
             <span className={`flex size-8 items-center justify-center rounded-lg ${saveState === "unavailable" ? "bg-warning text-warning-foreground" : "bg-success text-success-foreground"}`}><Database className="size-4" /></span>
             <div className="min-w-0">
-              <p className="truncate text-xs font-semibold">{saveState === "unavailable" ? "In-memory only" : saveState === "loading" ? "Opening store…" : "Saved to browser store"}</p>
+              <p className="truncate text-xs font-semibold">{saveState === "unavailable" ? "Store unavailable" : saveState === "loading" ? "Opening store…" : usesRelate ? "Saved to Relate" : "Saved to browser store"}</p>
               <p className="mt-1 truncate mono text-[9px] text-muted-foreground" title={savedAt ?? undefined}>{saveState === "saved" ? "Persistent local snapshot" : "Demo persistence"}</p>
             </div>
           </div>
@@ -130,7 +172,7 @@ function CaseWorkspace() {
         <div className="mt-6 grid items-start gap-6 xl:grid-cols-[minmax(0,1.75fr)_minmax(320px,0.75fr)]">
           <div className="min-w-0 space-y-4">
             <CaseGraphView graph={graph} selectedId={selectedNodeId} onSelect={selectNode} />
-            <section className="panel-flat p-4" aria-label="Selected evidence path">
+            <section id="selected-evidence" tabIndex={-1} className="panel-flat scroll-mt-24 p-4" aria-label="Selected evidence path">
               {selectedObservation && selectedEvidence && selectedSource ? (
                 <div>
                   <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -168,11 +210,10 @@ function CaseWorkspace() {
             </section>
           </div>
 
-          <section className="panel overflow-hidden">
+          <section id="guided-questions" tabIndex={-1} className="panel scroll-mt-24 overflow-hidden">
             <div className="border-b p-5">
-              <span className="eyebrow">Context assistant</span>
-              <h2 className="mt-3 text-lg font-semibold tracking-[-0.025em]">Ask the graph</h2>
-              <p className="mt-2 text-xs leading-5 text-muted-foreground">Prepared, bounded graph tools return an explanation, Cypher, and raw rows.</p>
+              <h2 className="text-lg font-semibold tracking-[-0.025em]">Guided questions</h2>
+              <p className="mt-2 text-xs leading-5 text-muted-foreground">Choose a question to see an answer, the evidence IDs behind it, and the underlying query and rows.</p>
             </div>
             <div className="space-y-2 p-3">
               {CONTEXT_QUESTIONS.map((question, index) => (
@@ -180,6 +221,7 @@ function CaseWorkspace() {
                   type="button"
                   key={question.id}
                   onClick={() => setActiveQuery(question.id)}
+                  aria-pressed={activeQuery === question.id}
                   className={`group w-full rounded-xl border p-4 text-left transition-colors ${activeQuery === question.id ? "border-primary bg-accent" : "bg-card hover:bg-muted"}`}
                 >
                   <div className="flex items-start gap-3">
@@ -193,13 +235,13 @@ function CaseWorkspace() {
                 </button>
               ))}
             </div>
+            {queryResult ? <div className="min-w-0 border-t p-3" aria-live="polite"><QueryResultPanel result={queryResult} onClose={() => setActiveQuery(null)} /></div> : null}
+            {queryMessage ? <p className="border-t p-4 text-sm" role="status">{queryMessage}</p> : null}
             <div className="border-t bg-muted/40 p-4">
               <div className="flex items-start gap-2.5 text-[11px] leading-5 text-muted-foreground"><ShieldCheck className="mt-0.5 size-3.5 shrink-0 text-primary" />Every generated statement includes IDs you can open. No open-ended agent has write access.</div>
             </div>
           </section>
         </div>
-
-        {queryResult ? <div className="mt-6"><QueryResultPanel result={queryResult} onClose={() => setActiveQuery(null)} /></div> : null}
 
         <div className="mt-6 grid items-start gap-6 xl:grid-cols-3">
           <section className="panel overflow-hidden">
@@ -267,15 +309,15 @@ function CaseWorkspace() {
 
         <div className="mt-6 flex items-start gap-3 rounded-xl border border-warning-foreground/20 bg-warning/45 p-4 text-xs leading-5 text-warning-foreground">
           <ShieldCheck className="mt-0.5 size-4 shrink-0" />
-          <p>This hosted prototype persists a transparent browser case store. Its Relate-compatible schema and Cypher views are demonstration fixtures; a live Relate engine is not connected in this preview.</p>
+          <p>{usesRelate ? "The local Relate engine stores this synthetic case and executes the guided Cypher queries." : "This preview saves the synthetic case in your browser and simulates the guided queries."}</p>
         </div>
       </main>
 
       <IntakeDialog
         open={intakeOpen}
         onOpenChange={setIntakeOpen}
-        onAdd={(input) => {
-          const id = addObservation(input);
+        onAdd={async (input) => {
+          const id = await addObservation(input);
           setSelectedNodeId(id);
           setActiveQuery("timeline");
           setConfirmation(`${id} was added with linked evidence, source, agent run, and proposed claim.`);
@@ -285,8 +327,8 @@ function CaseWorkspace() {
         graph={graph}
         claimId={reviewClaimId}
         onClose={() => setReviewClaimId(null)}
-        onReview={(claimId, decision, notes, reviewer) => {
-          reviewClaim(claimId, decision, notes, reviewer);
+        onReview={async (claimId, decision, notes, reviewer) => {
+          await reviewClaim(claimId, decision, notes, reviewer);
           setSelectedNodeId(claimId);
           setActiveQuery("contradictions");
           setConfirmation(`${claimId} was ${decision === "approve" ? "approved" : decision === "dispute" ? "marked disputed" : "rejected"}; a new human review was appended.`);

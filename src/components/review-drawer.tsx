@@ -20,12 +20,13 @@ export function ReviewDrawer({
   graph: CaseGraph;
   claimId: string | null;
   onClose: () => void;
-  onReview: (claimId: string, decision: Review["decision"], notes: string, reviewer: string) => void;
+  onReview: (claimId: string, decision: Review["decision"], notes: string, reviewer: string) => Promise<void>;
 }) {
   const [decision, setDecision] = useState<Review["decision"]>("approve");
   const [notes, setNotes] = useState("");
   const [reviewer, setReviewer] = useState("Demo reviewer");
   const [error, setError] = useState("");
+  const [pending, setPending] = useState(false);
   const claim = graph.claims.find((item) => item.id === claimId);
 
   useEffect(() => {
@@ -34,15 +35,23 @@ export function ReviewDrawer({
     setError("");
   }, [claimId]);
 
-  function submit(event: FormEvent<HTMLFormElement>) {
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!claimId) return;
     if (!notes.trim()) {
       setError("Add a short reason so another reviewer can follow your decision.");
       return;
     }
-    onReview(claimId, decision, notes, reviewer);
-    onClose();
+    setError("");
+    setPending(true);
+    try {
+      await onReview(claimId, decision, notes, reviewer);
+      onClose();
+    } catch (error) {
+      setError(error instanceof Error ? error.message : "Could not save the review.");
+    } finally {
+      setPending(false);
+    }
   }
 
   return (
@@ -130,7 +139,7 @@ export function ReviewDrawer({
               </div>
               <div className="sticky bottom-0 mt-auto flex gap-3 border-t bg-card p-5">
                 <Dialog.Close type="button" className="button-secondary flex-1">Cancel</Dialog.Close>
-                <button type="submit" className="button-primary flex-[1.4]">Save review to case</button>
+                <button type="submit" disabled={pending} className="button-primary flex-[1.4]">{pending ? "Saving…" : "Save review to case"}</button>
               </div>
             </form>
           ) : null}

@@ -22,4 +22,13 @@ describe("portable case persistence", () => {
       "Choose a valid synthetic Case Aurora export.",
     );
   });
+
+  it("detects changed review notes and rejects broken evidence links", () => {
+    const original = createInitialCase();
+    const edited = createInitialCase();
+    edited.reviews[0]!.notes = "Changed reason";
+    expect(verifyPersistedCase(edited, original).passed).toBe(false);
+    edited.evidence[0]!.sourceId = "missing";
+    expect(() => parseCaseGraph(serializeCase(edited))).toThrow("broken graph links");
+  });
 });
