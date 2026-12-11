@@ -1,0 +1,650 @@
+{
+  "id": "CASE-AT",
+  "slug": "aurora-terminal",
+  "title": "The Aurora Terminal",
+  "category": "Humanitarian review",
+  "accent": "#FF7058",
+  "risk": "High sensitivity · synthetic adult",
+  "setting": "Fictional city of Bellhaven · autumn evening",
+  "subject": "The whereabouts of a fictional adult after a transit disruption",
+  "synopsis": "A 28-year-old adult named Mara Vale was last confirmed leaving a community workshop. Four apparent sightings came in over three hours. The dramatic coincidence of a red jacket has drawn a crowd of online tipsters, but two reports are copies of one original photograph. Witnesses remember different times, and one may have mistaken a hospital shuttle for a regular bus.",
+  "opening": "The case arrives as a stack of witness notes, transit records, and screenshot reposts. A reporter says three people saw Mara at the terminal; the original sources show something less certain. The family does not want a public map or identification speculation. Review is limited to this invented case.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Nadia",
+      "quote": "I heard the closing announcement at the terminal around six ten. A person in a red jacket crossed toward the shuttle platform. I never saw their face.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Oren",
+      "quote": "My phone timestamp says 18:15, but my clock was running five minutes fast after the battery swap. I described a red jacket, not Mara.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Priya",
+      "quote": "The clinic log shows an adult arriving at 19:05; it does not contain a name. I did not personally see Mara.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Sol",
+      "quote": "My summary was based on the staff notebook. I did not see an additional person leave the terminal.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Reporter",
+      "quote": "I forwarded the phone picture and quoted the clinic register. Neither is my original observation.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "AT-PER-01",
+      "label": "Nadia",
+      "role": "source/witness",
+      "quote": "I heard the closing announcement at the terminal around six ten. A person in a red jacket crossed toward the shuttle platform. I never saw their face."
+    },
+    {
+      "id": "AT-PER-02",
+      "label": "Oren",
+      "role": "source/witness",
+      "quote": "My phone timestamp says 18:15, but my clock was running five minutes fast after the battery swap. I described a red jacket, not Mara."
+    },
+    {
+      "id": "AT-PER-03",
+      "label": "Priya",
+      "role": "source/witness",
+      "quote": "The clinic log shows an adult arriving at 19:05; it does not contain a name. I did not personally see Mara."
+    },
+    {
+      "id": "AT-PER-04",
+      "label": "Sol",
+      "role": "source/witness",
+      "quote": "My summary was based on the staff notebook. I did not see an additional person leave the terminal."
+    },
+    {
+      "id": "AT-PER-05",
+      "label": "Reporter",
+      "role": "source/witness",
+      "quote": "I forwarded the phone picture and quoted the clinic register. Neither is my original observation."
+    }
+  ],
+  "places": [
+    {
+      "id": "AT-PLC-01",
+      "label": "North concourse",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "AT-PLC-02",
+      "label": "Bus bay",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "AT-PLC-03",
+      "label": "Clinic reception",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "AT-SRC-01",
+      "label": "Witness intake notebook",
+      "kind": "direct interview",
+      "locator": "synthetic://aurora-terminal/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-02",
+      "label": "Original cellphone image metadata",
+      "kind": "original artifact",
+      "locator": "synthetic://aurora-terminal/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-03",
+      "label": "Community post sharing original photo",
+      "kind": "repost",
+      "locator": "synthetic://aurora-terminal/source/3",
+      "origin_id": "AT-SRC-02",
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-04",
+      "label": "Clinic front desk daybook",
+      "kind": "institutional record",
+      "locator": "synthetic://aurora-terminal/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-05",
+      "label": "Terminal shift summary of witness notebook",
+      "kind": "derivative record",
+      "locator": "synthetic://aurora-terminal/source/5",
+      "origin_id": "AT-SRC-01",
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-06",
+      "label": "Second repost of phone photograph",
+      "kind": "repost",
+      "locator": "synthetic://aurora-terminal/source/6",
+      "origin_id": "AT-SRC-03",
+      "recorded_at": "2026-11-18T08:00:00Z"
+    },
+    {
+      "id": "AT-SRC-07",
+      "label": "Local blog quoting clinic book",
+      "kind": "repost",
+      "locator": "synthetic://aurora-terminal/source/7",
+      "origin_id": "AT-SRC-04",
+      "recorded_at": "2026-11-18T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "AT-EVD-01",
+      "label": "Witness intake notebook — attached excerpt",
+      "kind": "direct interview",
+      "excerpt": "I heard the closing announcement at the terminal around six ten. A person in a red jacket crossed toward the shuttle platform. I never saw their face.",
+      "source_id": "AT-SRC-01",
+      "sha256": "4a36d9fcd6b7502ceac30f4c97e936d31e010ec439f87d31b6cf0c9538823a5b",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-02",
+      "label": "Original cellphone image metadata — attached excerpt",
+      "kind": "original artifact",
+      "excerpt": "My phone timestamp says 18:15, but my clock was running five minutes fast after the battery swap. I described a red jacket, not Mara.",
+      "source_id": "AT-SRC-02",
+      "sha256": "1723bf1875390bb427059d7f4be6ecfbd1c05f1aa430c0b6627270d23872dfae",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-03",
+      "label": "Community post sharing original photo — attached excerpt",
+      "kind": "repost",
+      "excerpt": "The clinic log shows an adult arriving at 19:05; it does not contain a name. I did not personally see Mara.",
+      "source_id": "AT-SRC-03",
+      "sha256": "b6b4ccb530b6c041a623e82b990383e719cb17bb741edc08aa19a7ecf06c9ab0",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-04",
+      "label": "Clinic front desk daybook — attached excerpt",
+      "kind": "institutional record",
+      "excerpt": "My summary was based on the staff notebook. I did not see an additional person leave the terminal.",
+      "source_id": "AT-SRC-04",
+      "sha256": "caecac3fdfdaa399f3247329bc2254fd06dc8e0be955c63f46d20e43965eb3ab",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-05",
+      "label": "Terminal shift summary of witness notebook — attached excerpt",
+      "kind": "derivative record",
+      "excerpt": "I forwarded the phone picture and quoted the clinic register. Neither is my original observation.",
+      "source_id": "AT-SRC-05",
+      "sha256": "b98b820982d9c71e53276c2eb6dae557dd581c8da1e977ff41e216e4933e7f47",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-06",
+      "label": "Second repost of phone photograph — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I heard the closing announcement at the terminal around six ten. A person in a red jacket crossed toward the shuttle platform. I never saw their face.",
+      "source_id": "AT-SRC-06",
+      "sha256": "9e8f2a4126d7fa9b0764bc06301b14e3966a3279efa21c508080c28024325183",
+      "synthetic": true
+    },
+    {
+      "id": "AT-EVD-07",
+      "label": "Local blog quoting clinic book — attached excerpt",
+      "kind": "repost",
+      "excerpt": "My phone timestamp says 18:15, but my clock was running five minutes fast after the battery swap. I described a red jacket, not Mara.",
+      "source_id": "AT-SRC-07",
+      "sha256": "93a2c6f96380b7a9da8cbe9d78908c2ff9db9c260cfb76250434aeaa05974f1d",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "AT-OBS-01",
+      "label": "Terminal loudspeaker account",
+      "description": "Terminal loudspeaker account",
+      "observed_at": "2026-11-18T18:10:00Z",
+      "reported_at": "2026-11-18T19:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Nadia",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AT-EVD-01"
+      ],
+      "place_id": "AT-PLC-01"
+    },
+    {
+      "id": "AT-OBS-02",
+      "label": "Red-jacket phone photograph",
+      "description": "Red-jacket phone photograph",
+      "observed_at": "2026-11-18T18:15:00Z",
+      "reported_at": "2026-11-18T19:15:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Oren",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "AT-EVD-02"
+      ],
+      "place_id": "AT-PLC-02"
+    },
+    {
+      "id": "AT-OBS-03",
+      "label": "Second social repost of red-jacket image",
+      "description": "Second social repost of red-jacket image",
+      "observed_at": "2026-11-18T18:18:00Z",
+      "reported_at": "2026-11-18T19:18:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Social repost",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "AT-EVD-03"
+      ],
+      "place_id": "AT-PLC-02"
+    },
+    {
+      "id": "AT-OBS-04",
+      "label": "Unidentified visitor recorded by clinic desk",
+      "description": "Unidentified visitor recorded by clinic desk",
+      "observed_at": "2026-11-18T19:05:00Z",
+      "reported_at": "2026-11-18T20:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Priya",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AT-EVD-04"
+      ],
+      "place_id": "AT-PLC-03"
+    },
+    {
+      "id": "AT-OBS-05",
+      "label": "Terminal staff follow-up paraphrases notebook",
+      "description": "Terminal staff follow-up paraphrases notebook",
+      "observed_at": "2026-11-18T18:07:00Z",
+      "reported_at": "2026-11-18T19:07:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Sol",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AT-EVD-05"
+      ],
+      "place_id": "AT-PLC-01"
+    },
+    {
+      "id": "AT-OBS-06",
+      "label": "Third repost recycles bus-bay photograph",
+      "description": "Third repost recycles bus-bay photograph",
+      "observed_at": "2026-11-18T18:22:00Z",
+      "reported_at": "2026-11-18T19:22:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Reporter",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AT-EVD-06"
+      ],
+      "place_id": "AT-PLC-02"
+    },
+    {
+      "id": "AT-OBS-07",
+      "label": "Local blog quotes unnamed clinic entry",
+      "description": "Local blog quotes unnamed clinic entry",
+      "observed_at": "2026-11-18T19:12:00Z",
+      "reported_at": "2026-11-18T20:12:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Reporter",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AT-EVD-07"
+      ],
+      "place_id": "AT-PLC-03"
+    }
+  ],
+  "claims": [
+    {
+      "id": "AT-CLM-01",
+      "label": "The terminal and bus photo are independent evidence of Mara.",
+      "text": "The terminal and bus photo are independent evidence of Mara.",
+      "warning": "Caution: neither shows identification and the two references share a subject cue.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AT-OBS-01",
+        "AT-OBS-02"
+      ]
+    },
+    {
+      "id": "AT-CLM-02",
+      "label": "The clinic arrival identifies Mara.",
+      "text": "The clinic arrival identifies Mara.",
+      "warning": "An unnamed log does not establish identity.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AT-OBS-04"
+      ]
+    },
+    {
+      "id": "AT-CLM-03",
+      "label": "Five independent witnesses confirm Mara’s route.",
+      "text": "Five independent witnesses confirm Mara’s route.",
+      "warning": "Witness names, repost counts and evidence origins must not be conflated.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AT-OBS-01",
+        "AT-OBS-02",
+        "AT-OBS-03",
+        "AT-OBS-05",
+        "AT-OBS-06",
+        "AT-OBS-07"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "AT-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "AT-EVD-01",
+      "target": "AT-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-EVD-02",
+      "target": "AT-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-SRC-03",
+      "target": "AT-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AT-EVD-03",
+      "target": "AT-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-EVD-04",
+      "target": "AT-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-SRC-05",
+      "target": "AT-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AT-EVD-05",
+      "target": "AT-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-SRC-06",
+      "target": "AT-SRC-03",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AT-EVD-06",
+      "target": "AT-SRC-06",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AT-SRC-07",
+      "target": "AT-SRC-04",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AT-EVD-07",
+      "target": "AT-SRC-07",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-01",
+      "target": "AT-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-01",
+      "target": "AT-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-01",
+      "target": "AT-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-02",
+      "target": "AT-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-02",
+      "target": "AT-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-02",
+      "target": "AT-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-03",
+      "target": "AT-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-03",
+      "target": "AT-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-04",
+      "target": "AT-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-04",
+      "target": "AT-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-04",
+      "target": "AT-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-05",
+      "target": "AT-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-05",
+      "target": "AT-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-05",
+      "target": "AT-PER-04",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-06",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-06",
+      "target": "AT-EVD-06",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-06",
+      "target": "AT-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-06",
+      "target": "AT-PER-05",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-OBS-07",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AT-OBS-07",
+      "target": "AT-EVD-07",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AT-OBS-07",
+      "target": "AT-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "AT-OBS-07",
+      "target": "AT-PER-05",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AT-CLM-01",
+      "target": "AT-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-01",
+      "target": "AT-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AT-CLM-02",
+      "target": "AT-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-AT",
+      "target": "AT-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-06",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-CLM-03",
+      "target": "AT-OBS-07",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "AT-RUN-01",
+      "target": "AT-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Seven reports involve five named witness or reporter roles but trace to only three originating source lineages: the intake notebook, Oren’s photograph and the clinic register. Reposts are not fresh corroboration. The clinic visitor is unnamed, Nadia never identified Mara by face, and clock offset remains unresolved.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

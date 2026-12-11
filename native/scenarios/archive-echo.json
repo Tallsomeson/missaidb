@@ -1,0 +1,510 @@
+{
+  "id": "CASE-AE",
+  "slug": "archive-echo",
+  "title": "Archive Echo",
+  "category": "Historical journalism",
+  "accent": "#D6A5AE",
+  "risk": "Oral history · fictional names",
+  "setting": "Fictional regional archives · two translations",
+  "subject": "One historical speech transcribed into three “witnesses”",
+  "synopsis": "An oral history appears in a bilingual transcript, a translated newspaper quotation, and a later family booklet. Different spellings of the central name make it look as if three people were interviewed. All texts derive from one 1979 reel. A caption date was altered by an editor without documenting why.",
+  "opening": "This case asks whether copied quotations and translated names should be represented as multiple independent people or as variants of a source whose interpretation is uncertain.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Archivist",
+      "quote": "The reel label says 1979. I did not date the events described inside it.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Translator",
+      "quote": "I rendered Mpho as Mphoh in English. They refer to the same phonetic name in my transcript.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Editor",
+      "quote": "I changed 1979 to 1981 in the caption because the booklet mentioned a flood. It was not documented.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "AE-PER-01",
+      "label": "Archivist",
+      "role": "source/witness",
+      "quote": "The reel label says 1979. I did not date the events described inside it."
+    },
+    {
+      "id": "AE-PER-02",
+      "label": "Translator",
+      "role": "source/witness",
+      "quote": "I rendered Mpho as Mphoh in English. They refer to the same phonetic name in my transcript."
+    },
+    {
+      "id": "AE-PER-03",
+      "label": "Editor",
+      "role": "source/witness",
+      "quote": "I changed 1979 to 1981 in the caption because the booklet mentioned a flood. It was not documented."
+    }
+  ],
+  "places": [
+    {
+      "id": "AE-PLC-01",
+      "label": "Tape vault",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "AE-PLC-02",
+      "label": "Translation desk",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "AE-PLC-03",
+      "label": "News archive",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "AE-PLC-04",
+      "label": "Local library",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "AE-SRC-01",
+      "label": "1979 oral reel accession",
+      "kind": "original recording",
+      "locator": "synthetic://archive-echo/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-12T08:00:00Z"
+    },
+    {
+      "id": "AE-SRC-02",
+      "label": "Bilingual translation of original reel",
+      "kind": "translation",
+      "locator": "synthetic://archive-echo/source/2",
+      "origin_id": "AE-SRC-01",
+      "recorded_at": "2026-11-12T08:00:00Z"
+    },
+    {
+      "id": "AE-SRC-03",
+      "label": "Newspaper copy of translation",
+      "kind": "repost",
+      "locator": "synthetic://archive-echo/source/3",
+      "origin_id": "AE-SRC-02",
+      "recorded_at": "2026-11-12T08:00:00Z"
+    },
+    {
+      "id": "AE-SRC-04",
+      "label": "Family booklet excerpt",
+      "kind": "repost",
+      "locator": "synthetic://archive-echo/source/4",
+      "origin_id": "AE-SRC-03",
+      "recorded_at": "2026-11-12T08:00:00Z"
+    },
+    {
+      "id": "AE-SRC-05",
+      "label": "Reel label verification sheet",
+      "kind": "document",
+      "locator": "synthetic://archive-echo/source/5",
+      "origin_id": "AE-SRC-01",
+      "recorded_at": "2026-11-12T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "AE-EVD-01",
+      "label": "1979 oral reel accession — attached excerpt",
+      "kind": "original recording",
+      "excerpt": "The reel label says 1979. I did not date the events described inside it.",
+      "source_id": "AE-SRC-01",
+      "sha256": "e7f936b2b4ce0b23f17e22f607e521f33180e914e444462e7fb678d823494138",
+      "synthetic": true
+    },
+    {
+      "id": "AE-EVD-02",
+      "label": "Bilingual translation of original reel — attached excerpt",
+      "kind": "translation",
+      "excerpt": "I rendered Mpho as Mphoh in English. They refer to the same phonetic name in my transcript.",
+      "source_id": "AE-SRC-02",
+      "sha256": "890340a912c81453307e3b5000a3dd2f76a35bd1d24adb38d97c0fd351d787f5",
+      "synthetic": true
+    },
+    {
+      "id": "AE-EVD-03",
+      "label": "Newspaper copy of translation — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I changed 1979 to 1981 in the caption because the booklet mentioned a flood. It was not documented.",
+      "source_id": "AE-SRC-03",
+      "sha256": "8be01f3624d34c174825ba3131ad32be591403b023e4cad0dfb642b767a2381b",
+      "synthetic": true
+    },
+    {
+      "id": "AE-EVD-04",
+      "label": "Family booklet excerpt — attached excerpt",
+      "kind": "repost",
+      "excerpt": "The reel label says 1979. I did not date the events described inside it.",
+      "source_id": "AE-SRC-04",
+      "sha256": "f3646eccfa1cde440eae964acf3fe29bf79072175b43cf9e1654d27fbae5e7ea",
+      "synthetic": true
+    },
+    {
+      "id": "AE-EVD-05",
+      "label": "Reel label verification sheet — attached excerpt",
+      "kind": "document",
+      "excerpt": "I rendered Mpho as Mphoh in English. They refer to the same phonetic name in my transcript.",
+      "source_id": "AE-SRC-05",
+      "sha256": "643a0083000e00e54f886c80f120b4a0e37135dd7a407a900c5d7c0617215e3b",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "AE-OBS-01",
+      "label": "Original reel accessioned by archive",
+      "description": "Original reel accessioned by archive",
+      "observed_at": "2026-11-12T10:00:00Z",
+      "reported_at": "2026-11-12T11:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Archivist",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AE-EVD-01"
+      ],
+      "place_id": "AE-PLC-01"
+    },
+    {
+      "id": "AE-OBS-02",
+      "label": "Translation version introduces Mphoh spelling",
+      "description": "Translation version introduces Mphoh spelling",
+      "observed_at": "2026-11-12T10:15:00Z",
+      "reported_at": "2026-11-12T11:15:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Translator",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "AE-EVD-02"
+      ],
+      "place_id": "AE-PLC-02"
+    },
+    {
+      "id": "AE-OBS-03",
+      "label": "Newspaper reprints translated excerpt",
+      "description": "Newspaper reprints translated excerpt",
+      "observed_at": "2026-11-12T11:00:00Z",
+      "reported_at": "2026-11-12T12:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Editorial desk",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "AE-EVD-03"
+      ],
+      "place_id": "AE-PLC-03"
+    },
+    {
+      "id": "AE-OBS-04",
+      "label": "Family booklet changes date to 1981",
+      "description": "Family booklet changes date to 1981",
+      "observed_at": "2026-11-12T11:10:00Z",
+      "reported_at": "2026-11-12T12:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Editor",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AE-EVD-04"
+      ],
+      "place_id": "AE-PLC-04"
+    },
+    {
+      "id": "AE-OBS-05",
+      "label": "Reel metadata checked against label",
+      "description": "Reel metadata checked against label",
+      "observed_at": "2026-11-12T12:00:00Z",
+      "reported_at": "2026-11-12T13:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Archive reviewer",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "AE-EVD-05"
+      ],
+      "place_id": "AE-PLC-01"
+    }
+  ],
+  "claims": [
+    {
+      "id": "AE-CLM-01",
+      "label": "Mpho and Mphoh are different speakers.",
+      "text": "Mpho and Mphoh are different speakers.",
+      "warning": "No independent proof; translation spelling may explain difference.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AE-OBS-01",
+        "AE-OBS-02",
+        "AE-OBS-03"
+      ]
+    },
+    {
+      "id": "AE-CLM-02",
+      "label": "Three independent interviews report the flood.",
+      "text": "Three independent interviews report the flood.",
+      "warning": "Every quote traces to the same reel.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AE-OBS-02",
+        "AE-OBS-03",
+        "AE-OBS-04"
+      ]
+    },
+    {
+      "id": "AE-CLM-03",
+      "label": "Events occurred in 1981.",
+      "text": "Events occurred in 1981.",
+      "warning": "1981 is a later editorial choice, not an original date.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "AE-OBS-01",
+        "AE-OBS-04"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "AE-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "AE-EVD-01",
+      "target": "AE-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AE-SRC-02",
+      "target": "AE-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AE-EVD-02",
+      "target": "AE-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AE-SRC-03",
+      "target": "AE-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AE-EVD-03",
+      "target": "AE-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AE-SRC-04",
+      "target": "AE-SRC-03",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AE-EVD-04",
+      "target": "AE-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "AE-SRC-05",
+      "target": "AE-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "AE-EVD-05",
+      "target": "AE-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AE-OBS-01",
+      "target": "AE-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AE-OBS-01",
+      "target": "AE-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "AE-OBS-01",
+      "target": "AE-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AE-OBS-02",
+      "target": "AE-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AE-OBS-02",
+      "target": "AE-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "AE-OBS-02",
+      "target": "AE-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AE-OBS-03",
+      "target": "AE-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AE-OBS-03",
+      "target": "AE-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AE-OBS-04",
+      "target": "AE-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AE-OBS-04",
+      "target": "AE-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "AE-OBS-04",
+      "target": "AE-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "AE-OBS-05",
+      "target": "AE-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "AE-OBS-05",
+      "target": "AE-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AE-CLM-01",
+      "target": "AE-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-CLM-01",
+      "target": "AE-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-CLM-01",
+      "target": "AE-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AE-CLM-02",
+      "target": "AE-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-CLM-02",
+      "target": "AE-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-CLM-02",
+      "target": "AE-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-AE",
+      "target": "AE-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "AE-CLM-03",
+      "target": "AE-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-CLM-03",
+      "target": "AE-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "AE-RUN-01",
+      "target": "AE-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Three texts all originate from one reel, while the variation in name spelling is a translation issue. The 1981 event date is unsupported and must not overwrite the primary accession year.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

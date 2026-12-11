@@ -1,0 +1,493 @@
+{
+  "id": "CASE-BC",
+  "slug": "blue-clinic",
+  "title": "The Blue Clinic Stockbook",
+  "category": "Health logistics research",
+  "accent": "#B7A4EE",
+  "risk": "Medical context · no patient data",
+  "setting": "Fictional Blue Clinic · monthly delivery",
+  "subject": "Missing medical stock or a clerical count discrepancy",
+  "synopsis": "A clinic ledger records a shortage of ten boxes, while delivery paperwork shows a different package count. A photographed carton label appears on two independent messages. One supplier used units of packs while the clinic counted boxes.",
+  "opening": "A rapid investigation could falsely blame a staff member. TraceGraph instead records the unit mismatch, keeps allegations as unreviewed claims, and follows photographs to a common source.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Hadi",
+      "quote": "I counted 14 boxes at the storage door, but the courier said each master carton held multiple smaller packs.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Iris",
+      "quote": "The delivery sheet has 24 packs, not 24 boxes.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Juno",
+      "quote": "My photo was forwarded twice without my explanation of the units.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "BC-PER-01",
+      "label": "Hadi",
+      "role": "source/witness",
+      "quote": "I counted 14 boxes at the storage door, but the courier said each master carton held multiple smaller packs."
+    },
+    {
+      "id": "BC-PER-02",
+      "label": "Iris",
+      "role": "source/witness",
+      "quote": "The delivery sheet has 24 packs, not 24 boxes."
+    },
+    {
+      "id": "BC-PER-03",
+      "label": "Juno",
+      "role": "source/witness",
+      "quote": "My photo was forwarded twice without my explanation of the units."
+    }
+  ],
+  "places": [
+    {
+      "id": "BC-PLC-01",
+      "label": "Store room",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "BC-PLC-02",
+      "label": "Goods gate",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "BC-PLC-03",
+      "label": "Team chat",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "BC-PLC-04",
+      "label": "Inventory office",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "BC-SRC-01",
+      "label": "Stockbook handwritten page",
+      "kind": "primary record",
+      "locator": "synthetic://blue-clinic/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-13T08:00:00Z"
+    },
+    {
+      "id": "BC-SRC-02",
+      "label": "Delivery receipt original",
+      "kind": "primary record",
+      "locator": "synthetic://blue-clinic/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-13T08:00:00Z"
+    },
+    {
+      "id": "BC-SRC-03",
+      "label": "Juno original carton photograph",
+      "kind": "original image",
+      "locator": "synthetic://blue-clinic/source/3",
+      "origin_id": null,
+      "recorded_at": "2026-11-13T08:00:00Z"
+    },
+    {
+      "id": "BC-SRC-04",
+      "label": "Forward of Juno photo",
+      "kind": "repost",
+      "locator": "synthetic://blue-clinic/source/4",
+      "origin_id": "BC-SRC-03",
+      "recorded_at": "2026-11-13T08:00:00Z"
+    },
+    {
+      "id": "BC-SRC-05",
+      "label": "Spreadsheet import",
+      "kind": "derived record",
+      "locator": "synthetic://blue-clinic/source/5",
+      "origin_id": "BC-SRC-02",
+      "recorded_at": "2026-11-13T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "BC-EVD-01",
+      "label": "Stockbook handwritten page — attached excerpt",
+      "kind": "primary record",
+      "excerpt": "I counted 14 boxes at the storage door, but the courier said each master carton held multiple smaller packs.",
+      "source_id": "BC-SRC-01",
+      "sha256": "17c1f33458bc20440c68dc8d0975edc0d62aa30e5deab891ee1c98a8878c4346",
+      "synthetic": true
+    },
+    {
+      "id": "BC-EVD-02",
+      "label": "Delivery receipt original — attached excerpt",
+      "kind": "primary record",
+      "excerpt": "The delivery sheet has 24 packs, not 24 boxes.",
+      "source_id": "BC-SRC-02",
+      "sha256": "243d90ece9394448596a73a51178c7605d969e191b3762b735f20b32448bc129",
+      "synthetic": true
+    },
+    {
+      "id": "BC-EVD-03",
+      "label": "Juno original carton photograph — attached excerpt",
+      "kind": "original image",
+      "excerpt": "My photo was forwarded twice without my explanation of the units.",
+      "source_id": "BC-SRC-03",
+      "sha256": "3a8a95156a5254d919d0603a1541274703622b13730f035158e0f5ff677b8918",
+      "synthetic": true
+    },
+    {
+      "id": "BC-EVD-04",
+      "label": "Forward of Juno photo — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I counted 14 boxes at the storage door, but the courier said each master carton held multiple smaller packs.",
+      "source_id": "BC-SRC-04",
+      "sha256": "b0c45397a817769d160e3b163aeb15615b2186c90551013dd4a32eda7cfed819",
+      "synthetic": true
+    },
+    {
+      "id": "BC-EVD-05",
+      "label": "Spreadsheet import — attached excerpt",
+      "kind": "derived record",
+      "excerpt": "The delivery sheet has 24 packs, not 24 boxes.",
+      "source_id": "BC-SRC-05",
+      "sha256": "3b84006ad006060e1d52f031fca83a69b6d2f6bd756dc679706045c7648ba12b",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "BC-OBS-01",
+      "label": "Storage room box count noted",
+      "description": "Storage room box count noted",
+      "observed_at": "2026-11-13T10:10:00Z",
+      "reported_at": "2026-11-13T11:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Hadi",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "BC-EVD-01"
+      ],
+      "place_id": "BC-PLC-01"
+    },
+    {
+      "id": "BC-OBS-02",
+      "label": "Delivery receipt lists 24 packs",
+      "description": "Delivery receipt lists 24 packs",
+      "observed_at": "2026-11-13T10:12:00Z",
+      "reported_at": "2026-11-13T11:12:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Iris",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "BC-EVD-02"
+      ],
+      "place_id": "BC-PLC-02"
+    },
+    {
+      "id": "BC-OBS-03",
+      "label": "Photo of blue carton label posted",
+      "description": "Photo of blue carton label posted",
+      "observed_at": "2026-11-13T10:22:00Z",
+      "reported_at": "2026-11-13T11:22:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Juno",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "BC-EVD-03"
+      ],
+      "place_id": "BC-PLC-02"
+    },
+    {
+      "id": "BC-OBS-04",
+      "label": "Forwarded carton label treated as separate arrival",
+      "description": "Forwarded carton label treated as separate arrival",
+      "observed_at": "2026-11-13T10:25:00Z",
+      "reported_at": "2026-11-13T11:25:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Forwarder",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "BC-EVD-04"
+      ],
+      "place_id": "BC-PLC-03"
+    },
+    {
+      "id": "BC-OBS-05",
+      "label": "Stock spreadsheet flags ten-unit shortage",
+      "description": "Stock spreadsheet flags ten-unit shortage",
+      "observed_at": "2026-11-13T11:05:00Z",
+      "reported_at": "2026-11-13T12:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "System",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "BC-EVD-05"
+      ],
+      "place_id": "BC-PLC-04"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BC-CLM-01",
+      "label": "Ten boxes were stolen.",
+      "text": "Ten boxes were stolen.",
+      "warning": "The unit mismatch is unresolved and cannot substantiate an accusation.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "BC-OBS-01",
+        "BC-OBS-02",
+        "BC-OBS-05"
+      ]
+    },
+    {
+      "id": "BC-CLM-02",
+      "label": "Two staff witnessed duplicate deliveries.",
+      "text": "Two staff witnessed duplicate deliveries.",
+      "warning": "Photographs share one original.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "BC-OBS-03",
+        "BC-OBS-04"
+      ]
+    },
+    {
+      "id": "BC-CLM-03",
+      "label": "The supplier delivered 24 boxes.",
+      "text": "The supplier delivered 24 boxes.",
+      "warning": "The receipt says packs, not boxes.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "BC-OBS-02"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "BC-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "BC-EVD-01",
+      "target": "BC-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "BC-EVD-02",
+      "target": "BC-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "BC-EVD-03",
+      "target": "BC-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "BC-SRC-04",
+      "target": "BC-SRC-03",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "BC-EVD-04",
+      "target": "BC-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "BC-SRC-05",
+      "target": "BC-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "BC-EVD-05",
+      "target": "BC-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "BC-OBS-01",
+      "target": "BC-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "BC-OBS-01",
+      "target": "BC-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "BC-OBS-01",
+      "target": "BC-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "BC-OBS-02",
+      "target": "BC-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "BC-OBS-02",
+      "target": "BC-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "BC-OBS-02",
+      "target": "BC-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "BC-OBS-03",
+      "target": "BC-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "BC-OBS-03",
+      "target": "BC-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "BC-OBS-03",
+      "target": "BC-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "BC-OBS-04",
+      "target": "BC-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "BC-OBS-04",
+      "target": "BC-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "BC-OBS-05",
+      "target": "BC-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "BC-OBS-05",
+      "target": "BC-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "BC-CLM-01",
+      "target": "BC-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "BC-CLM-01",
+      "target": "BC-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "BC-CLM-01",
+      "target": "BC-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "BC-CLM-02",
+      "target": "BC-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "BC-CLM-02",
+      "target": "BC-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-BC",
+      "target": "BC-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "BC-CLM-03",
+      "target": "BC-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "BC-CLM-03",
+      "target": "BC-CLM-01",
+      "type": "CONTRADICTS"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "BC-RUN-01",
+      "target": "BC-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Mixed units create an apparent discrepancy. The duplicate photo inflates confirmation. No allegation should be escalated without reconciliation of carton/pack/box units.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

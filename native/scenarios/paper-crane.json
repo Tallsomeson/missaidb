@@ -1,0 +1,479 @@
+{
+  "id": "CASE-PC",
+  "slug": "paper-crane",
+  "title": "The Paper Crane Shelter Log",
+  "category": "Humanitarian records",
+  "accent": "#ECA6B0",
+  "risk": "Sensitive pseudonyms · synthetic only",
+  "setting": "Fictional Crescent shelter · storm relocation",
+  "subject": "Shelter intake count and duplicate aliases",
+  "synopsis": "A shelter intake sheet contains three similar-looking aliases. Two appear to reflect the same anonymized ticket copied into separate registers. Counts differ between reception and the overnight tally, but no specific resident identity should be inferred from handwriting.",
+  "opening": "The team must reconcile forms without a public missing-person roster or re-identification of shelter guests. The correct output is a question about duplicate tickets, not a list of supposed identities.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Intake volunteer",
+      "quote": "The blue paper ticket was copied to our morning sheet. I did not collect legal names.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Shift supervisor",
+      "quote": "The overnight count includes people returning after a brief departure.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Records reviewer",
+      "quote": "The two “C-17” entries share the same stamp impression; they could be duplicate records.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "PC-PER-01",
+      "label": "Intake volunteer",
+      "role": "source/witness",
+      "quote": "The blue paper ticket was copied to our morning sheet. I did not collect legal names."
+    },
+    {
+      "id": "PC-PER-02",
+      "label": "Shift supervisor",
+      "role": "source/witness",
+      "quote": "The overnight count includes people returning after a brief departure."
+    },
+    {
+      "id": "PC-PER-03",
+      "label": "Records reviewer",
+      "role": "source/witness",
+      "quote": "The two “C-17” entries share the same stamp impression; they could be duplicate records."
+    }
+  ],
+  "places": [
+    {
+      "id": "PC-PLC-01",
+      "label": "Shelter desk",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "PC-PLC-02",
+      "label": "Records desk",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "PC-SRC-01",
+      "label": "Intake ticket original",
+      "kind": "restricted paper",
+      "locator": "synthetic://paper-crane/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-20T08:00:00Z"
+    },
+    {
+      "id": "PC-SRC-02",
+      "label": "Copied intake register",
+      "kind": "derivative",
+      "locator": "synthetic://paper-crane/source/2",
+      "origin_id": "PC-SRC-01",
+      "recorded_at": "2026-11-20T08:00:00Z"
+    },
+    {
+      "id": "PC-SRC-03",
+      "label": "Night shift total",
+      "kind": "primary tally",
+      "locator": "synthetic://paper-crane/source/3",
+      "origin_id": null,
+      "recorded_at": "2026-11-20T08:00:00Z"
+    },
+    {
+      "id": "PC-SRC-04",
+      "label": "Stamp comparison note",
+      "kind": "review record",
+      "locator": "synthetic://paper-crane/source/4",
+      "origin_id": "PC-SRC-01",
+      "recorded_at": "2026-11-20T08:00:00Z"
+    },
+    {
+      "id": "PC-SRC-05",
+      "label": "Morning count",
+      "kind": "primary tally",
+      "locator": "synthetic://paper-crane/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-20T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PC-EVD-01",
+      "label": "Intake ticket original — attached excerpt",
+      "kind": "restricted paper",
+      "excerpt": "The blue paper ticket was copied to our morning sheet. I did not collect legal names.",
+      "source_id": "PC-SRC-01",
+      "sha256": "9d1473caf5300d7ca5455c11c69d95734fa55b9d6089a7515732c33296f34996",
+      "synthetic": true
+    },
+    {
+      "id": "PC-EVD-02",
+      "label": "Copied intake register — attached excerpt",
+      "kind": "derivative",
+      "excerpt": "The overnight count includes people returning after a brief departure.",
+      "source_id": "PC-SRC-02",
+      "sha256": "714d5640e6719414efec2ed3c69246166b1ce897418ff356048e76b6bac769e7",
+      "synthetic": true
+    },
+    {
+      "id": "PC-EVD-03",
+      "label": "Night shift total — attached excerpt",
+      "kind": "primary tally",
+      "excerpt": "The two “C-17” entries share the same stamp impression; they could be duplicate records.",
+      "source_id": "PC-SRC-03",
+      "sha256": "ca867ce87efe0376ade0c5f41ef7c4b57467af278f2b5be7af804d89fd205ec2",
+      "synthetic": true
+    },
+    {
+      "id": "PC-EVD-04",
+      "label": "Stamp comparison note — attached excerpt",
+      "kind": "review record",
+      "excerpt": "The blue paper ticket was copied to our morning sheet. I did not collect legal names.",
+      "source_id": "PC-SRC-04",
+      "sha256": "e7cf5b9a97ba2778e6c033f5fc2edf6f6e1560367b56db9a55929ecb2599cfc4",
+      "synthetic": true
+    },
+    {
+      "id": "PC-EVD-05",
+      "label": "Morning count — attached excerpt",
+      "kind": "primary tally",
+      "excerpt": "The overnight count includes people returning after a brief departure.",
+      "source_id": "PC-SRC-05",
+      "sha256": "3c6da1e23b75bb3d3fb7225be8a9e0c57abf359da5636d005351e35898e60bf8",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "PC-OBS-01",
+      "label": "Intake register receives alias C-17",
+      "description": "Intake register receives alias C-17",
+      "observed_at": "2026-11-20T18:00:00Z",
+      "reported_at": "2026-11-20T19:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Intake volunteer",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PC-EVD-01"
+      ],
+      "place_id": "PC-PLC-01"
+    },
+    {
+      "id": "PC-OBS-02",
+      "label": "Morning form mirrors C-17 ticket",
+      "description": "Morning form mirrors C-17 ticket",
+      "observed_at": "2026-11-20T18:05:00Z",
+      "reported_at": "2026-11-20T19:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Records office",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "PC-EVD-02"
+      ],
+      "place_id": "PC-PLC-02"
+    },
+    {
+      "id": "PC-OBS-03",
+      "label": "Overnight total recorded",
+      "description": "Overnight total recorded",
+      "observed_at": "2026-11-20T23:50:00Z",
+      "reported_at": "2026-11-20T00:50:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Supervisor",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "PC-EVD-03"
+      ],
+      "place_id": "PC-PLC-01"
+    },
+    {
+      "id": "PC-OBS-04",
+      "label": "Duplicate stamp impression flagged",
+      "description": "Duplicate stamp impression flagged",
+      "observed_at": "2026-11-20T00:10:00Z",
+      "reported_at": "2026-11-20T01:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Records reviewer",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PC-EVD-04"
+      ],
+      "place_id": "PC-PLC-02"
+    },
+    {
+      "id": "PC-OBS-05",
+      "label": "Second shift count differs by two",
+      "description": "Second shift count differs by two",
+      "observed_at": "2026-11-20T08:15:00Z",
+      "reported_at": "2026-11-20T09:15:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "New shift",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PC-EVD-05"
+      ],
+      "place_id": "PC-PLC-01"
+    }
+  ],
+  "claims": [
+    {
+      "id": "PC-CLM-01",
+      "label": "Two C-17 forms represent two separate people.",
+      "text": "Two C-17 forms represent two separate people.",
+      "warning": "Ticket duplication may explain both forms; identities withheld.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PC-OBS-01",
+        "PC-OBS-02",
+        "PC-OBS-04"
+      ]
+    },
+    {
+      "id": "PC-CLM-02",
+      "label": "The overnight count proves two people vanished.",
+      "text": "The overnight count proves two people vanished.",
+      "warning": "Counts cannot establish individual identity or movement.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PC-OBS-03",
+        "PC-OBS-05"
+      ]
+    },
+    {
+      "id": "PC-CLM-03",
+      "label": "All records independently confirm occupancy.",
+      "text": "All records independently confirm occupancy.",
+      "warning": "At least one record is a copy.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PC-OBS-01",
+        "PC-OBS-02"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "PC-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "PC-EVD-01",
+      "target": "PC-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PC-SRC-02",
+      "target": "PC-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "PC-EVD-02",
+      "target": "PC-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PC-EVD-03",
+      "target": "PC-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PC-SRC-04",
+      "target": "PC-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "PC-EVD-04",
+      "target": "PC-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PC-EVD-05",
+      "target": "PC-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PC-OBS-01",
+      "target": "PC-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PC-OBS-01",
+      "target": "PC-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "PC-OBS-01",
+      "target": "PC-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PC-OBS-02",
+      "target": "PC-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PC-OBS-02",
+      "target": "PC-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PC-OBS-03",
+      "target": "PC-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PC-OBS-03",
+      "target": "PC-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PC-OBS-04",
+      "target": "PC-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PC-OBS-04",
+      "target": "PC-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "PC-OBS-04",
+      "target": "PC-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PC-OBS-05",
+      "target": "PC-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PC-OBS-05",
+      "target": "PC-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PC-CLM-01",
+      "target": "PC-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PC-CLM-01",
+      "target": "PC-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PC-CLM-01",
+      "target": "PC-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PC-CLM-02",
+      "target": "PC-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PC-CLM-02",
+      "target": "PC-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-PC",
+      "target": "PC-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PC-CLM-03",
+      "target": "PC-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PC-CLM-03",
+      "target": "PC-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "PC-RUN-01",
+      "target": "PC-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "The duplicate ticket and return-count rules explain discrepancies. No identity-level conclusion is appropriate; preserve pseudonyms and restrict underlying paperwork.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

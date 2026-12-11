@@ -1,0 +1,490 @@
+{
+  "id": "CASE-S",
+  "slug": "sandstone",
+  "title": "Sandstone Field Notes",
+  "category": "Conservation research",
+  "accent": "#A6BC86",
+  "risk": "Location stewardship · synthetic",
+  "setting": "Fictional Sandstone Reserve · wildlife project",
+  "subject": "Conflicting ranger observations and GPS offset",
+  "synopsis": "A field survey claims repeated species sightings in protected terrain. Three map pins use a different coordinate datum from the survey sheet, and a newsletter reproduces the same ranger sketch. Publishing coordinates could endanger wildlife, so the public demo hides precise sites.",
+  "opening": "The scientific question is whether the observations are independent and whether locations line up after geodetic conversion. No person-tracking or real species-location disclosure is enabled.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Tumi",
+      "quote": "I marked the location on paper; the GPS was set to a different datum.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Ula",
+      "quote": "The newsletter image is my copy of the ranger sketch, not a new observation.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Vee",
+      "quote": "I saw prints near the western track, but I cannot identify the species from prints alone.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "S-PER-01",
+      "label": "Tumi",
+      "role": "source/witness",
+      "quote": "I marked the location on paper; the GPS was set to a different datum."
+    },
+    {
+      "id": "S-PER-02",
+      "label": "Ula",
+      "role": "source/witness",
+      "quote": "The newsletter image is my copy of the ranger sketch, not a new observation."
+    },
+    {
+      "id": "S-PER-03",
+      "label": "Vee",
+      "role": "source/witness",
+      "quote": "I saw prints near the western track, but I cannot identify the species from prints alone."
+    }
+  ],
+  "places": [
+    {
+      "id": "S-PLC-01",
+      "label": "Coarse western sector",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "S-PLC-02",
+      "label": "Regional archive",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "S-PLC-03",
+      "label": "Lab office",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "S-PLC-04",
+      "label": "Coarse track sector",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-SRC-01",
+      "label": "Ranger original field note",
+      "kind": "primary field note",
+      "locator": "synthetic://sandstone/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "S-SRC-02",
+      "label": "Original ranger sketch",
+      "kind": "original image",
+      "locator": "synthetic://sandstone/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "S-SRC-03",
+      "label": "Newsletter copy of sketch",
+      "kind": "repost",
+      "locator": "synthetic://sandstone/source/3",
+      "origin_id": "S-SRC-02",
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "S-SRC-04",
+      "label": "GPS configuration report",
+      "kind": "technical note",
+      "locator": "synthetic://sandstone/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "S-SRC-05",
+      "label": "Track observation note",
+      "kind": "interview",
+      "locator": "synthetic://sandstone/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S-EVD-01",
+      "label": "Ranger original field note — attached excerpt",
+      "kind": "primary field note",
+      "excerpt": "I marked the location on paper; the GPS was set to a different datum.",
+      "source_id": "S-SRC-01",
+      "sha256": "ac41bb31c5e822c4f1a0273cbc364aee70bae19dd0d4201dab3b6e29a750dbcc",
+      "synthetic": true
+    },
+    {
+      "id": "S-EVD-02",
+      "label": "Original ranger sketch — attached excerpt",
+      "kind": "original image",
+      "excerpt": "The newsletter image is my copy of the ranger sketch, not a new observation.",
+      "source_id": "S-SRC-02",
+      "sha256": "290a234171789392e5e60335eb0ad53685a4386f1390448858dd1da65d94e0f5",
+      "synthetic": true
+    },
+    {
+      "id": "S-EVD-03",
+      "label": "Newsletter copy of sketch — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I saw prints near the western track, but I cannot identify the species from prints alone.",
+      "source_id": "S-SRC-03",
+      "sha256": "f685acc1f8f9f26db4df0c4bb55abc6b7c5dc6e3e42c4131932ac198a44c88f4",
+      "synthetic": true
+    },
+    {
+      "id": "S-EVD-04",
+      "label": "GPS configuration report — attached excerpt",
+      "kind": "technical note",
+      "excerpt": "I marked the location on paper; the GPS was set to a different datum.",
+      "source_id": "S-SRC-04",
+      "sha256": "15ee3049b00130131f0be9d0abede45a969ad29599edc6bd34244f2b198205cc",
+      "synthetic": true
+    },
+    {
+      "id": "S-EVD-05",
+      "label": "Track observation note — attached excerpt",
+      "kind": "interview",
+      "excerpt": "The newsletter image is my copy of the ranger sketch, not a new observation.",
+      "source_id": "S-SRC-05",
+      "sha256": "b00b1cf96e93f9d9fc66cd7cd9d6dfd28bf37af4a68e2ff84105aba27a274f30",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "S-OBS-01",
+      "label": "Ranger sighting near western ridge",
+      "description": "Ranger sighting near western ridge",
+      "observed_at": "2026-11-10T06:20:00Z",
+      "reported_at": "2026-11-10T07:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Tumi",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "S-EVD-01"
+      ],
+      "place_id": "S-PLC-01"
+    },
+    {
+      "id": "S-OBS-02",
+      "label": "Field sketch logged",
+      "description": "Field sketch logged",
+      "observed_at": "2026-11-10T07:01:00Z",
+      "reported_at": "2026-11-10T08:01:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Survey desk",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "S-EVD-02"
+      ],
+      "place_id": "S-PLC-01"
+    },
+    {
+      "id": "S-OBS-03",
+      "label": "Newsletter republishes field sketch",
+      "description": "Newsletter republishes field sketch",
+      "observed_at": "2026-11-10T07:02:00Z",
+      "reported_at": "2026-11-10T08:02:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Publisher",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "S-EVD-03"
+      ],
+      "place_id": "S-PLC-02"
+    },
+    {
+      "id": "S-OBS-04",
+      "label": "GPS datum mismatch noticed",
+      "description": "GPS datum mismatch noticed",
+      "observed_at": "2026-11-10T07:30:00Z",
+      "reported_at": "2026-11-10T08:30:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Analyst",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "S-EVD-04"
+      ],
+      "place_id": "S-PLC-03"
+    },
+    {
+      "id": "S-OBS-05",
+      "label": "Unidentified prints on track",
+      "description": "Unidentified prints on track",
+      "observed_at": "2026-11-10T08:05:00Z",
+      "reported_at": "2026-11-10T09:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Vee",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "S-EVD-05"
+      ],
+      "place_id": "S-PLC-04"
+    }
+  ],
+  "claims": [
+    {
+      "id": "S-CLM-01",
+      "label": "Three sightings independently confirm the species.",
+      "text": "Three sightings independently confirm the species.",
+      "warning": "Copies and unidentified prints do not establish three independent sightings.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "S-OBS-01",
+        "S-OBS-02",
+        "S-OBS-03",
+        "S-OBS-05"
+      ]
+    },
+    {
+      "id": "S-CLM-02",
+      "label": "Coordinates prove the animal crossed a restricted zone.",
+      "text": "Coordinates prove the animal crossed a restricted zone.",
+      "warning": "Datum offset makes geometry uncertain.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "S-OBS-01",
+        "S-OBS-04"
+      ]
+    },
+    {
+      "id": "S-CLM-03",
+      "label": "Newsletter image is a second ranger sighting.",
+      "text": "Newsletter image is a second ranger sighting.",
+      "warning": "Newsletter copied the original sketch.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "S-OBS-02",
+        "S-OBS-03"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "S-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "S-EVD-01",
+      "target": "S-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "S-EVD-02",
+      "target": "S-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "S-SRC-03",
+      "target": "S-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "S-EVD-03",
+      "target": "S-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "S-EVD-04",
+      "target": "S-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "S-EVD-05",
+      "target": "S-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "S-OBS-01",
+      "target": "S-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "S-OBS-01",
+      "target": "S-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "S-OBS-01",
+      "target": "S-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "S-OBS-02",
+      "target": "S-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "S-OBS-02",
+      "target": "S-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "S-OBS-03",
+      "target": "S-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "S-OBS-03",
+      "target": "S-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "S-OBS-04",
+      "target": "S-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "S-OBS-04",
+      "target": "S-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "S-OBS-05",
+      "target": "S-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "S-OBS-05",
+      "target": "S-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "S-OBS-05",
+      "target": "S-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "S-CLM-01",
+      "target": "S-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-CLM-01",
+      "target": "S-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-CLM-01",
+      "target": "S-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-CLM-01",
+      "target": "S-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "S-CLM-02",
+      "target": "S-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-CLM-02",
+      "target": "S-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-S",
+      "target": "S-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "S-CLM-03",
+      "target": "S-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-CLM-03",
+      "target": "S-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "S-RUN-01",
+      "target": "S-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Shared visual source and coordinate datum mismatch explain apparent multiplication and map conflict. Public location precision is intentionally coarse.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

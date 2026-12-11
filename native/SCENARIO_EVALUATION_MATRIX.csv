@@ -1,0 +1,121 @@
+id,case_id,scenario,test,expected,status,implementation_reference
+SC-01-CASE_LOAD,CASE-AT,The Aurora Terminal,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-TIMELINE,CASE-AT,The Aurora Terminal,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-SHARED_ORIGIN,CASE-AT,The Aurora Terminal,Copies not independent,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-PROVENANCE,CASE-AT,The Aurora Terminal,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-CLAIM,CASE-AT,The Aurora Terminal,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-REVIEW,CASE-AT,The Aurora Terminal,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-INTAKE,CASE-AT,The Aurora Terminal,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-PERSISTENCE,CASE-AT,The Aurora Terminal,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-PRIVACY,CASE-AT,The Aurora Terminal,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-01-VISUAL,CASE-AT,The Aurora Terminal,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-02-CASE_LOAD,CASE-AE,Archive Echo,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-TIMELINE,CASE-AE,Archive Echo,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-SHARED_ORIGIN,CASE-AE,Archive Echo,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-PROVENANCE,CASE-AE,Archive Echo,Observation to artifact to source,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-CLAIM,CASE-AE,Archive Echo,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-REVIEW,CASE-AE,Archive Echo,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-INTAKE,CASE-AE,Archive Echo,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-PERSISTENCE,CASE-AE,Archive Echo,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-PRIVACY,CASE-AE,Archive Echo,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-02-VISUAL,CASE-AE,Archive Echo,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-03-CASE_LOAD,CASE-BC,The Blue Clinic Stockbook,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-TIMELINE,CASE-BC,The Blue Clinic Stockbook,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-SHARED_ORIGIN,CASE-BC,The Blue Clinic Stockbook,Copies not independent,2,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-PROVENANCE,CASE-BC,The Blue Clinic Stockbook,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-CLAIM,CASE-BC,The Blue Clinic Stockbook,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-REVIEW,CASE-BC,The Blue Clinic Stockbook,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-INTAKE,CASE-BC,The Blue Clinic Stockbook,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-PERSISTENCE,CASE-BC,The Blue Clinic Stockbook,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-PRIVACY,CASE-BC,The Blue Clinic Stockbook,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-03-VISUAL,CASE-BC,The Blue Clinic Stockbook,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-04-CASE_LOAD,CASE-G,The Glasshouse Abstract,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-TIMELINE,CASE-G,The Glasshouse Abstract,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-SHARED_ORIGIN,CASE-G,The Glasshouse Abstract,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-PROVENANCE,CASE-G,The Glasshouse Abstract,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-CLAIM,CASE-G,The Glasshouse Abstract,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-REVIEW,CASE-G,The Glasshouse Abstract,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-INTAKE,CASE-G,The Glasshouse Abstract,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-PERSISTENCE,CASE-G,The Glasshouse Abstract,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-PRIVACY,CASE-G,The Glasshouse Abstract,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-04-VISUAL,CASE-G,The Glasshouse Abstract,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-05-CASE_LOAD,CASE-HA,Harbour Ash,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-TIMELINE,CASE-HA,Harbour Ash,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-SHARED_ORIGIN,CASE-HA,Harbour Ash,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-PROVENANCE,CASE-HA,Harbour Ash,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-CLAIM,CASE-HA,Harbour Ash,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-REVIEW,CASE-HA,Harbour Ash,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-INTAKE,CASE-HA,Harbour Ash,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-PERSISTENCE,CASE-HA,Harbour Ash,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-PRIVACY,CASE-HA,Harbour Ash,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-05-VISUAL,CASE-HA,Harbour Ash,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-06-CASE_LOAD,CASE-NM,Night Market Blue Bag,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-TIMELINE,CASE-NM,Night Market Blue Bag,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-SHARED_ORIGIN,CASE-NM,Night Market Blue Bag,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-PROVENANCE,CASE-NM,Night Market Blue Bag,Observation to artifact to source,4,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-CLAIM,CASE-NM,Night Market Blue Bag,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-REVIEW,CASE-NM,Night Market Blue Bag,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-INTAKE,CASE-NM,Night Market Blue Bag,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-PERSISTENCE,CASE-NM,Night Market Blue Bag,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-PRIVACY,CASE-NM,Night Market Blue Bag,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-06-VISUAL,CASE-NM,Night Market Blue Bag,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-07-CASE_LOAD,CASE-PC,The Paper Crane Shelter Log,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-TIMELINE,CASE-PC,The Paper Crane Shelter Log,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-SHARED_ORIGIN,CASE-PC,The Paper Crane Shelter Log,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-PROVENANCE,CASE-PC,The Paper Crane Shelter Log,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-CLAIM,CASE-PC,The Paper Crane Shelter Log,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-REVIEW,CASE-PC,The Paper Crane Shelter Log,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-INTAKE,CASE-PC,The Paper Crane Shelter Log,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-PERSISTENCE,CASE-PC,The Paper Crane Shelter Log,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-PRIVACY,CASE-PC,The Paper Crane Shelter Log,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-07-VISUAL,CASE-PC,The Paper Crane Shelter Log,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-08-CASE_LOAD,CASE-PL,The Paper Lantern Ledger,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-TIMELINE,CASE-PL,The Paper Lantern Ledger,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-SHARED_ORIGIN,CASE-PL,The Paper Lantern Ledger,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-PROVENANCE,CASE-PL,The Paper Lantern Ledger,Observation to artifact to source,4,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-CLAIM,CASE-PL,The Paper Lantern Ledger,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-REVIEW,CASE-PL,The Paper Lantern Ledger,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-INTAKE,CASE-PL,The Paper Lantern Ledger,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-PERSISTENCE,CASE-PL,The Paper Lantern Ledger,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-PRIVACY,CASE-PL,The Paper Lantern Ledger,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-08-VISUAL,CASE-PL,The Paper Lantern Ledger,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-09-CASE_LOAD,CASE-QS,The Quiet Signal,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-TIMELINE,CASE-QS,The Quiet Signal,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-SHARED_ORIGIN,CASE-QS,The Quiet Signal,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-PROVENANCE,CASE-QS,The Quiet Signal,Observation to artifact to source,3,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-CLAIM,CASE-QS,The Quiet Signal,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-REVIEW,CASE-QS,The Quiet Signal,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-INTAKE,CASE-QS,The Quiet Signal,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-PERSISTENCE,CASE-QS,The Quiet Signal,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-PRIVACY,CASE-QS,The Quiet Signal,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-09-VISUAL,CASE-QS,The Quiet Signal,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-10-CASE_LOAD,CASE-R,Riverbend Relief Convoy,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-TIMELINE,CASE-R,Riverbend Relief Convoy,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-SHARED_ORIGIN,CASE-R,Riverbend Relief Convoy,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-PROVENANCE,CASE-R,Riverbend Relief Convoy,Observation to artifact to source,4,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-CLAIM,CASE-R,Riverbend Relief Convoy,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-REVIEW,CASE-R,Riverbend Relief Convoy,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-INTAKE,CASE-R,Riverbend Relief Convoy,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-PERSISTENCE,CASE-R,Riverbend Relief Convoy,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-PRIVACY,CASE-R,Riverbend Relief Convoy,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-10-VISUAL,CASE-R,Riverbend Relief Convoy,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-11-CASE_LOAD,CASE-S,Sandstone Field Notes,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-TIMELINE,CASE-S,Sandstone Field Notes,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-SHARED_ORIGIN,CASE-S,Sandstone Field Notes,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-PROVENANCE,CASE-S,Sandstone Field Notes,Observation to artifact to source,4,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-CLAIM,CASE-S,Sandstone Field Notes,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-REVIEW,CASE-S,Sandstone Field Notes,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-INTAKE,CASE-S,Sandstone Field Notes,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-PERSISTENCE,CASE-S,Sandstone Field Notes,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-PRIVACY,CASE-S,Sandstone Field Notes,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-11-VISUAL,CASE-S,Sandstone Field Notes,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md
+SC-12-CASE_LOAD,CASE-WP,The Winter Platform,Case opens with all original records,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-TIMELINE,CASE-WP,The Winter Platform,Ordering preserves reported time,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-SHARED_ORIGIN,CASE-WP,The Winter Platform,Copies not independent,1,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-PROVENANCE,CASE-WP,The Winter Platform,Observation to artifact to source,4,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-CLAIM,CASE-WP,The Winter Platform,Interpretation remains unreviewed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-REVIEW,CASE-WP,The Winter Platform,Human choice saved with rationale,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-INTAKE,CASE-WP,The Winter Platform,New observation added as proposed,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-PERSISTENCE,CASE-WP,The Winter Platform,Single-file store reopens unchanged,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-PRIVACY,CASE-WP,The Winter Platform,No real identity/precise coordinates,Scenario-specific acceptance above,PASS - NATIVE PYTEST,tests/test_native.py::test_native_scenario
+SC-12-VISUAL,CASE-WP,The Winter Platform,Graph node to evidence inspector navigation,Scenario-specific acceptance above,PASS - NATIVE BROWSER,docs/NATIVE_QA_RUN.md

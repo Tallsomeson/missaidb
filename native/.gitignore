@@ -1,0 +1,12 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.local
+node_modules/
+data/*.rl
+# data/preview-cases.json is created as a development preview, not evidence of Relate.
+data/preview-cases.json
+.DS_Store

@@ -1,0 +1,483 @@
+{
+  "id": "CASE-R",
+  "slug": "riverbend",
+  "title": "Riverbend Relief Convoy",
+  "category": "Humanitarian logistics",
+  "accent": "#8FB78F",
+  "risk": "Aid movement · no live tracking",
+  "setting": "Fictional Riverbend county · flash floods",
+  "subject": "Aid convoy arrival and route accounting",
+  "synopsis": "Delivery teams report different arrival times because the route was diverted after a bridge closure. A volunteer’s map uses the old route, and two copied status notes are counted as separate eyewitness accounts.",
+  "opening": "The document trail offers several plausible explanations without revealing a real convoy or private recipient locations.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Kira",
+      "quote": "The bridge gate was closed by 13:50; the delivery lorry could not pass.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Luan",
+      "quote": "I saw a blue lorry at the north depot after 15:00, but do not know if it was the relief truck.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Miko",
+      "quote": "The driver sent one message; I forwarded it with an old route map attached.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "R-PER-01",
+      "label": "Kira",
+      "role": "source/witness",
+      "quote": "The bridge gate was closed by 13:50; the delivery lorry could not pass."
+    },
+    {
+      "id": "R-PER-02",
+      "label": "Luan",
+      "role": "source/witness",
+      "quote": "I saw a blue lorry at the north depot after 15:00, but do not know if it was the relief truck."
+    },
+    {
+      "id": "R-PER-03",
+      "label": "Miko",
+      "role": "source/witness",
+      "quote": "The driver sent one message; I forwarded it with an old route map attached."
+    }
+  ],
+  "places": [
+    {
+      "id": "R-PLC-01",
+      "label": "West bridge",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "R-PLC-02",
+      "label": "Field office",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "R-PLC-03",
+      "label": "North depot",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "R-PLC-04",
+      "label": "Community hub",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R-SRC-01",
+      "label": "County bridge closure bulletin",
+      "kind": "official record",
+      "locator": "synthetic://riverbend/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "id": "R-SRC-02",
+      "label": "Driver dispatch message",
+      "kind": "primary communication",
+      "locator": "synthetic://riverbend/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "id": "R-SRC-03",
+      "label": "Forwarded driver dispatch",
+      "kind": "repost",
+      "locator": "synthetic://riverbend/source/3",
+      "origin_id": "R-SRC-02",
+      "recorded_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "id": "R-SRC-04",
+      "label": "Volunteer eyewitness note",
+      "kind": "interview",
+      "locator": "synthetic://riverbend/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "id": "R-SRC-05",
+      "label": "Delivery receipt",
+      "kind": "document",
+      "locator": "synthetic://riverbend/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-22T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "R-EVD-01",
+      "label": "County bridge closure bulletin — attached excerpt",
+      "kind": "official record",
+      "excerpt": "The bridge gate was closed by 13:50; the delivery lorry could not pass.",
+      "source_id": "R-SRC-01",
+      "sha256": "339cb76cd3e9531aec10b61b17a00bd6ab18d05c71b3ec9a88e5a690a6b003d1",
+      "synthetic": true
+    },
+    {
+      "id": "R-EVD-02",
+      "label": "Driver dispatch message — attached excerpt",
+      "kind": "primary communication",
+      "excerpt": "I saw a blue lorry at the north depot after 15:00, but do not know if it was the relief truck.",
+      "source_id": "R-SRC-02",
+      "sha256": "1b72c0a9956318bf43ceed48cd9138c3b712e110fcc85fcb7e102419adf1898f",
+      "synthetic": true
+    },
+    {
+      "id": "R-EVD-03",
+      "label": "Forwarded driver dispatch — attached excerpt",
+      "kind": "repost",
+      "excerpt": "The driver sent one message; I forwarded it with an old route map attached.",
+      "source_id": "R-SRC-03",
+      "sha256": "af091e3950b80f09be392e96471f6586e28e3e20fd351be81bcb4cee276d5074",
+      "synthetic": true
+    },
+    {
+      "id": "R-EVD-04",
+      "label": "Volunteer eyewitness note — attached excerpt",
+      "kind": "interview",
+      "excerpt": "The bridge gate was closed by 13:50; the delivery lorry could not pass.",
+      "source_id": "R-SRC-04",
+      "sha256": "86342ddcadd2b5a2c73095a3b7f32afca23d9e8b60c690637d3ac3099ecb824f",
+      "synthetic": true
+    },
+    {
+      "id": "R-EVD-05",
+      "label": "Delivery receipt — attached excerpt",
+      "kind": "document",
+      "excerpt": "I saw a blue lorry at the north depot after 15:00, but do not know if it was the relief truck.",
+      "source_id": "R-SRC-05",
+      "sha256": "2a8dbfecb7f5b6030e6a5c95fd4dfc560c13782003a14a2c49edb68d1d05711c",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "R-OBS-01",
+      "label": "Bridge marked closed",
+      "description": "Bridge marked closed",
+      "observed_at": "2026-11-22T13:50:00Z",
+      "reported_at": "2026-11-22T14:50:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Kira",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "R-EVD-01"
+      ],
+      "place_id": "R-PLC-01"
+    },
+    {
+      "id": "R-OBS-02",
+      "label": "Delivery dispatch confirms diversion",
+      "description": "Delivery dispatch confirms diversion",
+      "observed_at": "2026-11-22T14:05:00Z",
+      "reported_at": "2026-11-22T15:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Dispatch",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "R-EVD-02"
+      ],
+      "place_id": "R-PLC-02"
+    },
+    {
+      "id": "R-OBS-03",
+      "label": "Forwarded dispatch message enters log",
+      "description": "Forwarded dispatch message enters log",
+      "observed_at": "2026-11-22T14:07:00Z",
+      "reported_at": "2026-11-22T15:07:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Miko",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "R-EVD-03"
+      ],
+      "place_id": "R-PLC-02"
+    },
+    {
+      "id": "R-OBS-04",
+      "label": "Blue lorry at north depot",
+      "description": "Blue lorry at north depot",
+      "observed_at": "2026-11-22T15:10:00Z",
+      "reported_at": "2026-11-22T16:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Luan",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "R-EVD-04"
+      ],
+      "place_id": "R-PLC-03"
+    },
+    {
+      "id": "R-OBS-05",
+      "label": "Delivery receipt signed at community hub",
+      "description": "Delivery receipt signed at community hub",
+      "observed_at": "2026-11-22T15:45:00Z",
+      "reported_at": "2026-11-22T16:45:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Receiving team",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "R-EVD-05"
+      ],
+      "place_id": "R-PLC-04"
+    }
+  ],
+  "claims": [
+    {
+      "id": "R-CLM-01",
+      "label": "Two dispatchers independently confirmed the route.",
+      "text": "Two dispatchers independently confirmed the route.",
+      "warning": "Second account is a forwarded original.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "R-OBS-02",
+        "R-OBS-03"
+      ]
+    },
+    {
+      "id": "R-CLM-02",
+      "label": "The 15:10 blue vehicle was the aid truck.",
+      "text": "The 15:10 blue vehicle was the aid truck.",
+      "warning": "Color and approximate location are inadequate identification.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "R-OBS-04"
+      ]
+    },
+    {
+      "id": "R-CLM-03",
+      "label": "The convoy used the bridge after it was closed.",
+      "text": "The convoy used the bridge after it was closed.",
+      "warning": "Old map may be the source of route confusion.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "R-OBS-01",
+        "R-OBS-02",
+        "R-OBS-03"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "R-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "R-EVD-01",
+      "target": "R-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "R-EVD-02",
+      "target": "R-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "R-SRC-03",
+      "target": "R-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "R-EVD-03",
+      "target": "R-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "R-EVD-04",
+      "target": "R-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "R-EVD-05",
+      "target": "R-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "R-OBS-01",
+      "target": "R-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "R-OBS-01",
+      "target": "R-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "R-OBS-01",
+      "target": "R-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "R-OBS-02",
+      "target": "R-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "R-OBS-02",
+      "target": "R-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "R-OBS-03",
+      "target": "R-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "R-OBS-03",
+      "target": "R-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "R-OBS-03",
+      "target": "R-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "R-OBS-04",
+      "target": "R-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "R-OBS-04",
+      "target": "R-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "R-OBS-04",
+      "target": "R-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "R-OBS-05",
+      "target": "R-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "R-OBS-05",
+      "target": "R-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "R-CLM-01",
+      "target": "R-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "R-CLM-01",
+      "target": "R-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "R-CLM-02",
+      "target": "R-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-R",
+      "target": "R-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "R-CLM-03",
+      "target": "R-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "R-CLM-03",
+      "target": "R-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "R-CLM-03",
+      "target": "R-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "R-RUN-01",
+      "target": "R-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "The old map and forwarded message explain apparent divergence. Nothing establishes that the blue lorry was the convoy. Final signed receipt is stronger evidence for arrival than speculative route identity.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

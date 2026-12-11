@@ -1,0 +1,482 @@
+{
+  "id": "CASE-G",
+  "slug": "glasshouse",
+  "title": "The Glasshouse Abstract",
+  "category": "Research integrity",
+  "accent": "#86C8E7",
+  "risk": "Academic research · fictional",
+  "setting": "Fictional Glasshouse University · conference review",
+  "subject": "Potential dataset reuse and duplicated scientific citations",
+  "synopsis": "Two abstracts report similar results, but both cite a common preprint. An assistant misread a chart legend and described an increased rate as a decline. The time of analysis differs from the publication date and the underlying dataset identifier changed by one character.",
+  "opening": "The review team wants to identify source dependencies and possible transcription errors before making reputational allegations.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Neri",
+      "quote": "I copied the result from the conference abstract, not the raw data.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Ola",
+      "quote": "The graph legend used reverse colors in the PDF proof. We issued a corrected figure.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Paz",
+      "quote": "Dataset A06 and A0G were confused by OCR; the document needs direct visual verification.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "G-PER-01",
+      "label": "Neri",
+      "role": "source/witness",
+      "quote": "I copied the result from the conference abstract, not the raw data."
+    },
+    {
+      "id": "G-PER-02",
+      "label": "Ola",
+      "role": "source/witness",
+      "quote": "The graph legend used reverse colors in the PDF proof. We issued a corrected figure."
+    },
+    {
+      "id": "G-PER-03",
+      "label": "Paz",
+      "role": "source/witness",
+      "quote": "Dataset A06 and A0G were confused by OCR; the document needs direct visual verification."
+    }
+  ],
+  "places": [
+    {
+      "id": "G-PLC-01",
+      "label": "Preprint index",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "G-PLC-02",
+      "label": "Event archive",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "G-PLC-03",
+      "label": "Research office",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "G-PLC-04",
+      "label": "Library desk",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "G-SRC-01",
+      "label": "Preprint primary text",
+      "kind": "original paper",
+      "locator": "synthetic://glasshouse/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-17T08:00:00Z"
+    },
+    {
+      "id": "G-SRC-02",
+      "label": "Abstract copied from preprint",
+      "kind": "derivative",
+      "locator": "synthetic://glasshouse/source/2",
+      "origin_id": "G-SRC-01",
+      "recorded_at": "2026-11-17T08:00:00Z"
+    },
+    {
+      "id": "G-SRC-03",
+      "label": "Poster derived from abstract",
+      "kind": "derivative",
+      "locator": "synthetic://glasshouse/source/3",
+      "origin_id": "G-SRC-02",
+      "recorded_at": "2026-11-17T08:00:00Z"
+    },
+    {
+      "id": "G-SRC-04",
+      "label": "Corrected legend notice",
+      "kind": "correction",
+      "locator": "synthetic://glasshouse/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-17T08:00:00Z"
+    },
+    {
+      "id": "G-SRC-05",
+      "label": "OCR verification note",
+      "kind": "review",
+      "locator": "synthetic://glasshouse/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-17T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "G-EVD-01",
+      "label": "Preprint primary text — attached excerpt",
+      "kind": "original paper",
+      "excerpt": "I copied the result from the conference abstract, not the raw data.",
+      "source_id": "G-SRC-01",
+      "sha256": "8eb91c2e364bd7b370d226eeb324a05edb3dd03acd30a1f5bcce336a13d927d8",
+      "synthetic": true
+    },
+    {
+      "id": "G-EVD-02",
+      "label": "Abstract copied from preprint — attached excerpt",
+      "kind": "derivative",
+      "excerpt": "The graph legend used reverse colors in the PDF proof. We issued a corrected figure.",
+      "source_id": "G-SRC-02",
+      "sha256": "1ab37862a5d7574f1b7bbeca810c5cd5c6625a7f20b254d33ee41ad7d037dc15",
+      "synthetic": true
+    },
+    {
+      "id": "G-EVD-03",
+      "label": "Poster derived from abstract — attached excerpt",
+      "kind": "derivative",
+      "excerpt": "Dataset A06 and A0G were confused by OCR; the document needs direct visual verification.",
+      "source_id": "G-SRC-03",
+      "sha256": "c19946ae9aeef6395918a19a32b722e8f30649776c1f8781ee31e4fd53fd86cd",
+      "synthetic": true
+    },
+    {
+      "id": "G-EVD-04",
+      "label": "Corrected legend notice — attached excerpt",
+      "kind": "correction",
+      "excerpt": "I copied the result from the conference abstract, not the raw data.",
+      "source_id": "G-SRC-04",
+      "sha256": "728c3158a55a911ed2a2637bb8fd58d3bff0ce270f9a9a1ffb62c8c12bce1505",
+      "synthetic": true
+    },
+    {
+      "id": "G-EVD-05",
+      "label": "OCR verification note — attached excerpt",
+      "kind": "review",
+      "excerpt": "The graph legend used reverse colors in the PDF proof. We issued a corrected figure.",
+      "source_id": "G-SRC-05",
+      "sha256": "d3e69f12b6534b4ebfc0e1938c6a50507860a91a209e4a2c96a3106a4989968b",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "G-OBS-01",
+      "label": "Original preprint released",
+      "description": "Original preprint released",
+      "observed_at": "2026-11-17T09:00:00Z",
+      "reported_at": "2026-11-17T10:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Repository",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "G-EVD-01"
+      ],
+      "place_id": "G-PLC-01"
+    },
+    {
+      "id": "G-OBS-02",
+      "label": "Conference abstract repeats estimate",
+      "description": "Conference abstract repeats estimate",
+      "observed_at": "2026-11-17T09:30:00Z",
+      "reported_at": "2026-11-17T10:30:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Neri",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "G-EVD-02"
+      ],
+      "place_id": "G-PLC-02"
+    },
+    {
+      "id": "G-OBS-03",
+      "label": "Poster summary shares same estimate",
+      "description": "Poster summary shares same estimate",
+      "observed_at": "2026-11-17T09:31:00Z",
+      "reported_at": "2026-11-17T10:31:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Poster desk",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "G-EVD-03"
+      ],
+      "place_id": "G-PLC-02"
+    },
+    {
+      "id": "G-OBS-04",
+      "label": "Figure corrected after reviewer note",
+      "description": "Figure corrected after reviewer note",
+      "observed_at": "2026-11-17T10:20:00Z",
+      "reported_at": "2026-11-17T11:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Ola",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "G-EVD-04"
+      ],
+      "place_id": "G-PLC-03"
+    },
+    {
+      "id": "G-OBS-05",
+      "label": "Dataset code OCR mismatch found",
+      "description": "Dataset code OCR mismatch found",
+      "observed_at": "2026-11-17T11:05:00Z",
+      "reported_at": "2026-11-17T12:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Paz",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "G-EVD-05"
+      ],
+      "place_id": "G-PLC-04"
+    }
+  ],
+  "claims": [
+    {
+      "id": "G-CLM-01",
+      "label": "Two independent studies replicated the finding.",
+      "text": "Two independent studies replicated the finding.",
+      "warning": "These publications may be one analysis repackaged.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "G-OBS-01",
+        "G-OBS-02",
+        "G-OBS-03"
+      ]
+    },
+    {
+      "id": "G-CLM-02",
+      "label": "Rate fell in the corrected chart.",
+      "text": "Rate fell in the corrected chart.",
+      "warning": "Original legend and corrected legend must be compared.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "G-OBS-04"
+      ]
+    },
+    {
+      "id": "G-CLM-03",
+      "label": "Dataset A0G was used.",
+      "text": "Dataset A0G was used.",
+      "warning": "Identifier may be OCR artifact.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "G-OBS-05"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "G-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "G-EVD-01",
+      "target": "G-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "G-SRC-02",
+      "target": "G-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "G-EVD-02",
+      "target": "G-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "G-SRC-03",
+      "target": "G-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "G-EVD-03",
+      "target": "G-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "G-EVD-04",
+      "target": "G-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "G-EVD-05",
+      "target": "G-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "G-OBS-01",
+      "target": "G-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "G-OBS-01",
+      "target": "G-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "G-OBS-02",
+      "target": "G-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "G-OBS-02",
+      "target": "G-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "G-OBS-02",
+      "target": "G-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "G-OBS-03",
+      "target": "G-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "G-OBS-03",
+      "target": "G-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "G-OBS-04",
+      "target": "G-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "G-OBS-04",
+      "target": "G-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "G-OBS-04",
+      "target": "G-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "G-OBS-05",
+      "target": "G-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "G-OBS-05",
+      "target": "G-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "G-OBS-05",
+      "target": "G-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "G-CLM-01",
+      "target": "G-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "G-CLM-01",
+      "target": "G-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "G-CLM-01",
+      "target": "G-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "G-CLM-02",
+      "target": "G-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-G",
+      "target": "G-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "G-CLM-03",
+      "target": "G-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "G-RUN-01",
+      "target": "G-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "The number of publications is not the number of independent datasets. The poster and abstract share one preprint. A figure legend correction and OCR identifier transposition invalidate confident conclusions.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

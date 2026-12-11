@@ -1,0 +1,477 @@
+{
+  "id": "CASE-WP",
+  "slug": "winter-platform",
+  "title": "The Winter Platform",
+  "category": "Research investigation",
+  "accent": "#7CA9ED",
+  "risk": "Witness reliability · fictional",
+  "setting": "Fictional Briarline station · cold December",
+  "subject": "Train departure reconstructed from inconsistent clocks",
+  "synopsis": "A train delay incident produces a ticket scan, two wristwatch accounts and a station photograph. Each witness reports a different departure minute. The station clock had been stopped during repairs, while the camera recorded UTC and the notes were in local time.",
+  "opening": "The mystery is temporal rather than personal. What seems like a falsified official schedule may be three perfectly genuine observations made using incompatible time bases.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Emi",
+      "quote": "I noted 07:55 from the platform clock. Later I learned the clock was stuck.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Flor",
+      "quote": "My watch read 08:04 when the last train cleared the bridge; it was synchronized the prior week.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Gari",
+      "quote": "The camera stamp is UTC. I wrote it into my witness note as local time by mistake.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "WP-PER-01",
+      "label": "Emi",
+      "role": "source/witness",
+      "quote": "I noted 07:55 from the platform clock. Later I learned the clock was stuck."
+    },
+    {
+      "id": "WP-PER-02",
+      "label": "Flor",
+      "role": "source/witness",
+      "quote": "My watch read 08:04 when the last train cleared the bridge; it was synchronized the prior week."
+    },
+    {
+      "id": "WP-PER-03",
+      "label": "Gari",
+      "role": "source/witness",
+      "quote": "The camera stamp is UTC. I wrote it into my witness note as local time by mistake."
+    }
+  ],
+  "places": [
+    {
+      "id": "WP-PLC-01",
+      "label": "East platform",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "WP-PLC-02",
+      "label": "Bridge",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "WP-PLC-03",
+      "label": "Station control",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "WP-PLC-04",
+      "label": "Booking office",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "WP-SRC-01",
+      "label": "Maintenance notice and stopped clock",
+      "kind": "maintenance document",
+      "locator": "synthetic://winter-platform/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-16T08:00:00Z"
+    },
+    {
+      "id": "WP-SRC-02",
+      "label": "Flor handwritten note",
+      "kind": "direct witness",
+      "locator": "synthetic://winter-platform/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-16T08:00:00Z"
+    },
+    {
+      "id": "WP-SRC-03",
+      "label": "CCTV UTC original",
+      "kind": "original video",
+      "locator": "synthetic://winter-platform/source/3",
+      "origin_id": null,
+      "recorded_at": "2026-11-16T08:00:00Z"
+    },
+    {
+      "id": "WP-SRC-04",
+      "label": "Station service notice",
+      "kind": "official record",
+      "locator": "synthetic://winter-platform/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-16T08:00:00Z"
+    },
+    {
+      "id": "WP-SRC-05",
+      "label": "Copy of clock photograph",
+      "kind": "repost",
+      "locator": "synthetic://winter-platform/source/5",
+      "origin_id": "WP-SRC-01",
+      "recorded_at": "2026-11-16T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "WP-EVD-01",
+      "label": "Maintenance notice and stopped clock — attached excerpt",
+      "kind": "maintenance document",
+      "excerpt": "I noted 07:55 from the platform clock. Later I learned the clock was stuck.",
+      "source_id": "WP-SRC-01",
+      "sha256": "840a256c2b02cb913b11eecba27399f72fc39af8649c7243c4e949b13fa6a9d9",
+      "synthetic": true
+    },
+    {
+      "id": "WP-EVD-02",
+      "label": "Flor handwritten note — attached excerpt",
+      "kind": "direct witness",
+      "excerpt": "My watch read 08:04 when the last train cleared the bridge; it was synchronized the prior week.",
+      "source_id": "WP-SRC-02",
+      "sha256": "28fb6a950220cd616046ed0d352618cc8d1c5d7b24fe5f8581e67d61c9bc6502",
+      "synthetic": true
+    },
+    {
+      "id": "WP-EVD-03",
+      "label": "CCTV UTC original — attached excerpt",
+      "kind": "original video",
+      "excerpt": "The camera stamp is UTC. I wrote it into my witness note as local time by mistake.",
+      "source_id": "WP-SRC-03",
+      "sha256": "88dd6af4feb550e3314977543d1b9d19ba8a1b4e898ddb6c6d2ae136b43177af",
+      "synthetic": true
+    },
+    {
+      "id": "WP-EVD-04",
+      "label": "Station service notice — attached excerpt",
+      "kind": "official record",
+      "excerpt": "I noted 07:55 from the platform clock. Later I learned the clock was stuck.",
+      "source_id": "WP-SRC-04",
+      "sha256": "3de79ba6cdbd5cb29dc270972e086f875d03eda8883464dbcc32906d555ac40f",
+      "synthetic": true
+    },
+    {
+      "id": "WP-EVD-05",
+      "label": "Copy of clock photograph — attached excerpt",
+      "kind": "repost",
+      "excerpt": "My watch read 08:04 when the last train cleared the bridge; it was synchronized the prior week.",
+      "source_id": "WP-SRC-05",
+      "sha256": "1fc5aa9c9f54ff0a42e96b182851cd576606f747435977e3babd95fd53640a43",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "WP-OBS-01",
+      "label": "Platform clock appears frozen",
+      "description": "Platform clock appears frozen",
+      "observed_at": "2026-11-16T07:55:00Z",
+      "reported_at": "2026-11-16T08:55:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Emi",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "WP-EVD-01"
+      ],
+      "place_id": "WP-PLC-01"
+    },
+    {
+      "id": "WP-OBS-02",
+      "label": "Watch records passing train",
+      "description": "Watch records passing train",
+      "observed_at": "2026-11-16T08:04:00Z",
+      "reported_at": "2026-11-16T09:04:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Flor",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "WP-EVD-02"
+      ],
+      "place_id": "WP-PLC-02"
+    },
+    {
+      "id": "WP-OBS-03",
+      "label": "CCTV frame copied with UTC stamp",
+      "description": "CCTV frame copied with UTC stamp",
+      "observed_at": "2026-11-16T07:04:00Z",
+      "reported_at": "2026-11-16T08:04:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Gari",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "WP-EVD-03"
+      ],
+      "place_id": "WP-PLC-03"
+    },
+    {
+      "id": "WP-OBS-04",
+      "label": "Delay notice issued",
+      "description": "Delay notice issued",
+      "observed_at": "2026-11-16T08:14:00Z",
+      "reported_at": "2026-11-16T09:14:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Station board",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "WP-EVD-04"
+      ],
+      "place_id": "WP-PLC-04"
+    },
+    {
+      "id": "WP-OBS-05",
+      "label": "Social claim recirculates clock photo",
+      "description": "Social claim recirculates clock photo",
+      "observed_at": "2026-11-16T08:06:00Z",
+      "reported_at": "2026-11-16T09:06:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Public repost",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "WP-EVD-05"
+      ],
+      "place_id": "WP-PLC-01"
+    }
+  ],
+  "claims": [
+    {
+      "id": "WP-CLM-01",
+      "label": "A CCTV discrepancy proves the official time was fabricated.",
+      "text": "A CCTV discrepancy proves the official time was fabricated.",
+      "warning": "CCTV is UTC and journal notes are local.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "WP-OBS-02",
+        "WP-OBS-03"
+      ]
+    },
+    {
+      "id": "WP-CLM-02",
+      "label": "Two independent photographs confirm 07:55.",
+      "text": "Two independent photographs confirm 07:55.",
+      "warning": "Second account reuses the same clock source.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "WP-OBS-01",
+        "WP-OBS-05"
+      ]
+    },
+    {
+      "id": "WP-CLM-03",
+      "label": "The train left at exactly 08:04.",
+      "text": "The train left at exactly 08:04.",
+      "warning": "An individual wristwatch observation carries uncertainty.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "WP-OBS-02"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "WP-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "WP-EVD-01",
+      "target": "WP-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "WP-EVD-02",
+      "target": "WP-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "WP-EVD-03",
+      "target": "WP-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "WP-EVD-04",
+      "target": "WP-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "WP-SRC-05",
+      "target": "WP-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "WP-EVD-05",
+      "target": "WP-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "WP-OBS-01",
+      "target": "WP-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "WP-OBS-01",
+      "target": "WP-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "WP-OBS-01",
+      "target": "WP-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "WP-OBS-02",
+      "target": "WP-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "WP-OBS-02",
+      "target": "WP-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "WP-OBS-02",
+      "target": "WP-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "WP-OBS-03",
+      "target": "WP-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "WP-OBS-03",
+      "target": "WP-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "WP-OBS-03",
+      "target": "WP-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "WP-OBS-04",
+      "target": "WP-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "WP-OBS-04",
+      "target": "WP-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "WP-OBS-05",
+      "target": "WP-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "WP-OBS-05",
+      "target": "WP-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "WP-CLM-01",
+      "target": "WP-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "WP-CLM-01",
+      "target": "WP-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "WP-CLM-02",
+      "target": "WP-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "WP-CLM-02",
+      "target": "WP-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-WP",
+      "target": "WP-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "WP-CLM-03",
+      "target": "WP-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "WP-RUN-01",
+      "target": "WP-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Clock repair records explain 07:55. The CCTV discrepancy is a timezone-conversion error. No exact departure can be certified without reconciling these time systems.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

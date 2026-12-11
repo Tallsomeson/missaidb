@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#111820"/>
+  <meta name="description" content="MissAI TraceGraph — follow the evidence, question every connection, preserve the source."/>
+  <title>MissAI — The evidence has a story</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-group">
+        <div class="brandmark" aria-label="MissAI orbit symbol"><span class="brandmark-dot"></span></div>
+        <div><div class="brand-name">miss<span>ai.</span></div><div class="brand-subtitle">TRACEGRAPH / INVESTIGATE</div></div>
+      </div>
+      <div class="sidebar-divider"></div>
+      <div class="side-small">CASE WORKSPACE <span id="caseCount">12</span></div>
+      <div class="case-search-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.7"/><path d="m16.5 16.5 5 5" stroke="currentColor" stroke-width="1.7"/></svg><input id="caseSearch" placeholder="Search case files" autocomplete="off" aria-label="Search case files"/></div>
+      <nav id="caseList" class="case-list" aria-label="Synthetic case files"><div class="side-empty">Loading case files…</div></nav>
+      <div class="sidebar-foot">
+        <div class="privacy-signal"><span class="signal-dot"></span> TRAINING MATERIAL · FICTIONAL</div>
+        <div class="sidebar-help">All witnesses, events and evidence in this experience are invented. No live person tracking or real investigative claims.</div>
+        <a href="https://relatedb.ai/docs/" target="_blank" rel="noopener noreferrer">How the graph works <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+
+    <main class="workspace" id="workspace">
+      <header class="topbar">
+        <div class="top-left"><button id="mobileMenu" class="icon-btn menu-btn" aria-label="Toggle case navigation">☰</button><span class="top-eyebrow">A MORE INTELLIGIBLE TRUTH</span><span class="top-slash">/</span><span class="top-location" id="breadcrumb">CASE WORKSPACE</span></div>
+        <div class="top-right"><span id="storageBadge" class="storage-pill"><span class="pulse-dot"></span> CHECKING STORAGE</span><button id="exportBtn" class="top-button" title="Export the selected synthetic case">Export case <span>↗</span></button></div>
+      </header>
+
+      <section class="masthead" aria-labelledby="mainTitle">
+        <div class="masthead-grain"></div>
+        <div class="masthead-top"><div class="eyebrow orange">THE EVIDENCE HAS A STORY</div><div class="masthead-counter">01 — CONNECTED CONTEXT</div></div>
+        <div class="masthead-grid"><div><h1 id="mainTitle">A hundred clues.<br/><em>One missing link.</em></h1><p>Follow where every statement came from. See when independent accounts aren't independent. Make every conclusion accountable to its evidence.</p></div><div class="masthead-emblem"><svg viewBox="0 0 240 240" aria-hidden="true"><circle cx="120" cy="120" r="94" fill="none" stroke="#d0d4d9" stroke-opacity=".28" stroke-width="1"/><circle cx="120" cy="120" r="56" fill="none" stroke="#d0d4d9" stroke-opacity=".22" stroke-width="1"/><circle cx="120" cy="120" r="21" fill="none" stroke="#ff785d" stroke-width="2.2"/><circle cx="120" cy="120" r="5" fill="#ff785d"/><path d="M25 120H99M141 120H215M120 25V99M120 141V215" stroke="#d0d4d9" stroke-opacity=".3" stroke-width="1"/><circle cx="54" cy="54" r="5" fill="#a4d5c3"/><circle cx="195" cy="84" r="5" fill="#ff785d"/><circle cx="171" cy="196" r="5" fill="#a4d5c3"/><path d="M54 54L120 120 195 84M120 120 171 196" fill="none" stroke="#ff785d" stroke-opacity=".7" stroke-width="1.2" stroke-dasharray="4 5"/></svg><div>RELATIONSHIPS<br/>CHANGE THE STORY</div></div></div>
+      </section>
+
+      <section class="case-heading" id="caseHeading"><div class="mini-brow">OPEN CASE FILE</div><div class="heading-row"><div><div class="case-tag" id="caseCategory">SELECT A CASE</div><h2 id="caseTitle">Loading synthetic investigations…</h2><p id="caseSynopsis"></p></div><button class="secondary-button" id="toggleStory">Read the case brief <span>↗</span></button></div><div class="meta-line"><span id="caseSetting"></span><span class="sep">●</span><span id="caseRisk"></span><span class="sep">●</span><span id="caseId"></span></div></section>
+
+      <section class="stat-strip" id="stats" aria-label="Case graph statistics"></section>
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="Case workspace views">
+        <button class="tab active" data-view="overview">Overview</button>
+        <button class="tab" data-view="graph">Connection graph</button>
+        <button class="tab" data-view="evidence">Evidence inbox</button>
+        <button class="tab" data-view="compare">Compare witnesses</button>
+        <button class="tab" data-view="timeline">Timeline</button>
+        <button class="tab" data-view="sources">Source audit</button>
+        <button class="tab" data-view="review">Review room</button>
+        <button class="tab" data-view="intake">Intake desk</button>
+        <button class="tab" data-view="handoff">Handoff</button>
+      </div>
+
+      <section id="viewHost" class="view-host"><div class="loading-mast">Assembling the evidence…</div></section>
+      <footer class="site-foot"><span>MISS<span class="accent">AI</span> TRACEGRAPH</span><span>CONTEXT, CONNECTED · EVERY CLAIM HAS A PATH</span><span>100% SYNTHETIC TRAINING WORKSPACE</span></footer>
+    </main>
+    <div id="mobileVeil" class="mobile-veil" hidden></div>
+  </div>
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden><section id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle"><button id="drawerClose" class="icon-btn close-drawer" aria-label="Close details">✕</button><div id="drawerBody"></div></section></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

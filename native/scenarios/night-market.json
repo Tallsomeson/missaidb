@@ -1,0 +1,494 @@
+{
+  "id": "CASE-NM",
+  "slug": "night-market",
+  "title": "Night Market Blue Bag",
+  "category": "Public-interest reporting",
+  "accent": "#F0A87C",
+  "risk": "Ambiguous property report · fictional",
+  "setting": "Fictional Night Market festival · evening",
+  "subject": "Competing descriptions of a lost bag and travel route",
+  "synopsis": "A lost-item report describes a blue canvas bag. Someone else reports a blue shopping bag in a different lane. A volunteer reposted the first report with the second location added, accidentally making the reports appear linked. Camera angles obscure logos and size.",
+  "opening": "An apparently coherent chain from a volunteer chat may be an accidental composite of two different items. The team must avoid assigning the bag or associating individuals without corroboration.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Quin",
+      "quote": "The bag I saw was cloth and shoulder height; I did not read a logo.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Rae",
+      "quote": "Mine looked plastic and small, but the lighting was terrible.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Sami",
+      "quote": "I copied the blue-bag report and added the lane name from another volunteer; that was my mistake.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "NM-PER-01",
+      "label": "Quin",
+      "role": "source/witness",
+      "quote": "The bag I saw was cloth and shoulder height; I did not read a logo."
+    },
+    {
+      "id": "NM-PER-02",
+      "label": "Rae",
+      "role": "source/witness",
+      "quote": "Mine looked plastic and small, but the lighting was terrible."
+    },
+    {
+      "id": "NM-PER-03",
+      "label": "Sami",
+      "role": "source/witness",
+      "quote": "I copied the blue-bag report and added the lane name from another volunteer; that was my mistake."
+    }
+  ],
+  "places": [
+    {
+      "id": "NM-PLC-01",
+      "label": "Craft lane",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "NM-PLC-02",
+      "label": "Produce lane",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "NM-PLC-03",
+      "label": "Volunteer chat",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "NM-PLC-04",
+      "label": "Market office",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "NM-PLC-05",
+      "label": "Lost and found",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "NM-SRC-01",
+      "label": "Quin original note",
+      "kind": "interview",
+      "locator": "synthetic://night-market/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-15T08:00:00Z"
+    },
+    {
+      "id": "NM-SRC-02",
+      "label": "Rae original note",
+      "kind": "interview",
+      "locator": "synthetic://night-market/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-15T08:00:00Z"
+    },
+    {
+      "id": "NM-SRC-03",
+      "label": "Volunteer composite message",
+      "kind": "repost",
+      "locator": "synthetic://night-market/source/3",
+      "origin_id": "NM-SRC-01",
+      "recorded_at": "2026-11-15T08:00:00Z"
+    },
+    {
+      "id": "NM-SRC-04",
+      "label": "CCTV still",
+      "kind": "image",
+      "locator": "synthetic://night-market/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-15T08:00:00Z"
+    },
+    {
+      "id": "NM-SRC-05",
+      "label": "Lost-property book",
+      "kind": "record",
+      "locator": "synthetic://night-market/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-15T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "NM-EVD-01",
+      "label": "Quin original note — attached excerpt",
+      "kind": "interview",
+      "excerpt": "The bag I saw was cloth and shoulder height; I did not read a logo.",
+      "source_id": "NM-SRC-01",
+      "sha256": "57fe178a8f41ef7da9a08e096a47d636dac432cccd94f76ec8d674533b44e7f7",
+      "synthetic": true
+    },
+    {
+      "id": "NM-EVD-02",
+      "label": "Rae original note — attached excerpt",
+      "kind": "interview",
+      "excerpt": "Mine looked plastic and small, but the lighting was terrible.",
+      "source_id": "NM-SRC-02",
+      "sha256": "96e5763d34f7423b2f579335623aa494461d355263976fbf8e28a26c9df49ee9",
+      "synthetic": true
+    },
+    {
+      "id": "NM-EVD-03",
+      "label": "Volunteer composite message — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I copied the blue-bag report and added the lane name from another volunteer; that was my mistake.",
+      "source_id": "NM-SRC-03",
+      "sha256": "7e1f20947173463efbee643cd3963b1ff494a2e1bae834264ba73ac23fc39fe9",
+      "synthetic": true
+    },
+    {
+      "id": "NM-EVD-04",
+      "label": "CCTV still — attached excerpt",
+      "kind": "image",
+      "excerpt": "The bag I saw was cloth and shoulder height; I did not read a logo.",
+      "source_id": "NM-SRC-04",
+      "sha256": "e479e1af99023b0ddecb0b6a606ada48eb502647f621149716848956bbeb695a",
+      "synthetic": true
+    },
+    {
+      "id": "NM-EVD-05",
+      "label": "Lost-property book — attached excerpt",
+      "kind": "record",
+      "excerpt": "Mine looked plastic and small, but the lighting was terrible.",
+      "source_id": "NM-SRC-05",
+      "sha256": "a1f1c95e2875d619a51c64f834381d660bb0d4fe65676cc62d19e97c6bb275ab",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "NM-OBS-01",
+      "label": "Canvas bag by craft stalls",
+      "description": "Canvas bag by craft stalls",
+      "observed_at": "2026-11-15T18:35:00Z",
+      "reported_at": "2026-11-15T19:35:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Quin",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "NM-EVD-01"
+      ],
+      "place_id": "NM-PLC-01"
+    },
+    {
+      "id": "NM-OBS-02",
+      "label": "Plastic bag near produce area",
+      "description": "Plastic bag near produce area",
+      "observed_at": "2026-11-15T18:41:00Z",
+      "reported_at": "2026-11-15T19:41:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Rae",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "NM-EVD-02"
+      ],
+      "place_id": "NM-PLC-02"
+    },
+    {
+      "id": "NM-OBS-03",
+      "label": "Chat repost combines bag and lane details",
+      "description": "Chat repost combines bag and lane details",
+      "observed_at": "2026-11-15T18:45:00Z",
+      "reported_at": "2026-11-15T19:45:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Sami",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "NM-EVD-03"
+      ],
+      "place_id": "NM-PLC-03"
+    },
+    {
+      "id": "NM-OBS-04",
+      "label": "Photo does not show distinguishing marks",
+      "description": "Photo does not show distinguishing marks",
+      "observed_at": "2026-11-15T19:00:00Z",
+      "reported_at": "2026-11-15T20:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "CCTV reviewer",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "NM-EVD-04"
+      ],
+      "place_id": "NM-PLC-04"
+    },
+    {
+      "id": "NM-OBS-05",
+      "label": "Lost-property register lists blue tote",
+      "description": "Lost-property register lists blue tote",
+      "observed_at": "2026-11-15T19:20:00Z",
+      "reported_at": "2026-11-15T20:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Coordinator",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "NM-EVD-05"
+      ],
+      "place_id": "NM-PLC-05"
+    }
+  ],
+  "claims": [
+    {
+      "id": "NM-CLM-01",
+      "label": "All reports describe the same bag.",
+      "text": "All reports describe the same bag.",
+      "warning": "Material and size diverge; link is unverified.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "NM-OBS-01",
+        "NM-OBS-02",
+        "NM-OBS-03"
+      ]
+    },
+    {
+      "id": "NM-CLM-02",
+      "label": "The bag moved from craft to produce lane.",
+      "text": "The bag moved from craft to produce lane.",
+      "warning": "No continuous tracking, and repost blended details.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "NM-OBS-01",
+        "NM-OBS-02",
+        "NM-OBS-03"
+      ]
+    },
+    {
+      "id": "NM-CLM-03",
+      "label": "The CCTV proves ownership.",
+      "text": "The CCTV proves ownership.",
+      "warning": "Image has no identifying feature.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "NM-OBS-04"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "NM-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "NM-EVD-01",
+      "target": "NM-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "NM-EVD-02",
+      "target": "NM-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "NM-SRC-03",
+      "target": "NM-SRC-01",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "NM-EVD-03",
+      "target": "NM-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "NM-EVD-04",
+      "target": "NM-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "NM-EVD-05",
+      "target": "NM-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "NM-OBS-01",
+      "target": "NM-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "NM-OBS-01",
+      "target": "NM-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "NM-OBS-01",
+      "target": "NM-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "NM-OBS-02",
+      "target": "NM-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "NM-OBS-02",
+      "target": "NM-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "NM-OBS-02",
+      "target": "NM-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "NM-OBS-03",
+      "target": "NM-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "NM-OBS-03",
+      "target": "NM-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "NM-OBS-03",
+      "target": "NM-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "NM-OBS-04",
+      "target": "NM-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "NM-OBS-04",
+      "target": "NM-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "NM-OBS-05",
+      "target": "NM-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "NM-OBS-05",
+      "target": "NM-PLC-05",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "NM-CLM-01",
+      "target": "NM-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "NM-CLM-01",
+      "target": "NM-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "NM-CLM-01",
+      "target": "NM-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "NM-CLM-02",
+      "target": "NM-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "NM-CLM-02",
+      "target": "NM-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "NM-CLM-02",
+      "target": "NM-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-NM",
+      "target": "NM-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "NM-CLM-03",
+      "target": "NM-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "NM-RUN-01",
+      "target": "NM-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "A volunteer combined two original notes, producing an apparent journey. The canvas/plastic difference is unresolved and cannot identify an owner.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

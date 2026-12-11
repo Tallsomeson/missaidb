@@ -1,0 +1,476 @@
+{
+  "id": "CASE-PL",
+  "slug": "paper-lantern",
+  "title": "The Paper Lantern Ledger",
+  "category": "Investigative journalism",
+  "accent": "#F2B45B",
+  "risk": "Public procurement · fictional",
+  "setting": "Fictional East Quay council · fiscal quarter",
+  "subject": "An apparent vendor network in fictional municipal procurement",
+  "synopsis": "Three vendors bid on a library refurbishment. A researcher notices that two invoices have nearly identical footer text, while a source claims the bids were independent. A third-party transcription service introduced one wrong digit in the project number. A shared address points to a registered agent, not necessarily common ownership.",
+  "opening": "The procurement folder seems to prove a rigged contract. In fact, two impressive screenshots derive from one leaked scan, and the shared address is a serviced office. MissAI must uncover documentary dependencies without treating similarity as guilt.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Lena",
+      "quote": "I copied the invoice footer from the tender pack. The second supplier might use the same template; I do not know who owns them.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Tarek",
+      "quote": "The reference is PL-417, not PL-471. I corrected the OCR in my notebook after checking the original paper.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Ivo",
+      "quote": "The council board approved the project before the bids, but I cannot say who wrote the specification.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "PL-PER-01",
+      "label": "Lena",
+      "role": "source/witness",
+      "quote": "I copied the invoice footer from the tender pack. The second supplier might use the same template; I do not know who owns them."
+    },
+    {
+      "id": "PL-PER-02",
+      "label": "Tarek",
+      "role": "source/witness",
+      "quote": "The reference is PL-417, not PL-471. I corrected the OCR in my notebook after checking the original paper."
+    },
+    {
+      "id": "PL-PER-03",
+      "label": "Ivo",
+      "role": "source/witness",
+      "quote": "The council board approved the project before the bids, but I cannot say who wrote the specification."
+    }
+  ],
+  "places": [
+    {
+      "id": "PL-PLC-01",
+      "label": "Council archive",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "PL-PLC-02",
+      "label": "Office archive",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "PL-PLC-03",
+      "label": "Reporter inbox",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "PL-PLC-04",
+      "label": "Registry portal",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "PL-PLC-05",
+      "label": "Scanning desk",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "PL-SRC-01",
+      "label": "Public tender archive",
+      "kind": "official document",
+      "locator": "synthetic://paper-lantern/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "PL-SRC-02",
+      "label": "Invoice master PDF",
+      "kind": "original document",
+      "locator": "synthetic://paper-lantern/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "PL-SRC-03",
+      "label": "Forwarded screenshot of master PDF",
+      "kind": "repost",
+      "locator": "synthetic://paper-lantern/source/3",
+      "origin_id": "PL-SRC-02",
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "PL-SRC-04",
+      "label": "Fictional business register",
+      "kind": "registry",
+      "locator": "synthetic://paper-lantern/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "PL-SRC-05",
+      "label": "OCR correction log",
+      "kind": "manual verification",
+      "locator": "synthetic://paper-lantern/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PL-EVD-01",
+      "label": "Public tender archive — attached excerpt",
+      "kind": "official document",
+      "excerpt": "I copied the invoice footer from the tender pack. The second supplier might use the same template; I do not know who owns them.",
+      "source_id": "PL-SRC-01",
+      "sha256": "d1915a3194b9a6b1db8ff97e53d2c6e62a615090a42e43411ae99c65e9ebbf20",
+      "synthetic": true
+    },
+    {
+      "id": "PL-EVD-02",
+      "label": "Invoice master PDF — attached excerpt",
+      "kind": "original document",
+      "excerpt": "The reference is PL-417, not PL-471. I corrected the OCR in my notebook after checking the original paper.",
+      "source_id": "PL-SRC-02",
+      "sha256": "83157bc66c63b3c5f416848e479c0e92290ce265475f4acb8797cd06127db3d2",
+      "synthetic": true
+    },
+    {
+      "id": "PL-EVD-03",
+      "label": "Forwarded screenshot of master PDF — attached excerpt",
+      "kind": "repost",
+      "excerpt": "The council board approved the project before the bids, but I cannot say who wrote the specification.",
+      "source_id": "PL-SRC-03",
+      "sha256": "3e7f24a56a827fc7b53fa003a8ff123d0a7bcb55623e8d9c9673e6fa5e19ea88",
+      "synthetic": true
+    },
+    {
+      "id": "PL-EVD-04",
+      "label": "Fictional business register — attached excerpt",
+      "kind": "registry",
+      "excerpt": "I copied the invoice footer from the tender pack. The second supplier might use the same template; I do not know who owns them.",
+      "source_id": "PL-SRC-04",
+      "sha256": "76bd864de9a3fc40e6145fc19f566d96b5c3a148232edeb2b2ff037b5d59d2fa",
+      "synthetic": true
+    },
+    {
+      "id": "PL-EVD-05",
+      "label": "OCR correction log — attached excerpt",
+      "kind": "manual verification",
+      "excerpt": "The reference is PL-417, not PL-471. I corrected the OCR in my notebook after checking the original paper.",
+      "source_id": "PL-SRC-05",
+      "sha256": "28a67969c7f3619aebc723cd6ba31058fe3183e0cbb999adaaa343cc834fffee",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "PL-OBS-01",
+      "label": "Council tender first published",
+      "description": "Council tender first published",
+      "observed_at": "2026-11-21T09:20:00Z",
+      "reported_at": "2026-11-21T10:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Ivo",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PL-EVD-01"
+      ],
+      "place_id": "PL-PLC-01"
+    },
+    {
+      "id": "PL-OBS-02",
+      "label": "Supplier A invoice footer matches sample",
+      "description": "Supplier A invoice footer matches sample",
+      "observed_at": "2026-11-21T10:05:00Z",
+      "reported_at": "2026-11-21T11:05:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Lena",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "PL-EVD-02"
+      ],
+      "place_id": "PL-PLC-02"
+    },
+    {
+      "id": "PL-OBS-03",
+      "label": "Screenshot with identical footer circulated",
+      "description": "Screenshot with identical footer circulated",
+      "observed_at": "2026-11-21T10:12:00Z",
+      "reported_at": "2026-11-21T11:12:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Repost",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "PL-EVD-03"
+      ],
+      "place_id": "PL-PLC-03"
+    },
+    {
+      "id": "PL-OBS-04",
+      "label": "Vendor address matches another bidder",
+      "description": "Vendor address matches another bidder",
+      "observed_at": "2026-11-21T11:30:00Z",
+      "reported_at": "2026-11-21T12:30:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Registry extract",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PL-EVD-04"
+      ],
+      "place_id": "PL-PLC-04"
+    },
+    {
+      "id": "PL-OBS-05",
+      "label": "OCR number mismatch found",
+      "description": "OCR number mismatch found",
+      "observed_at": "2026-11-21T11:42:00Z",
+      "reported_at": "2026-11-21T12:42:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Tarek",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "PL-EVD-05"
+      ],
+      "place_id": "PL-PLC-05"
+    }
+  ],
+  "claims": [
+    {
+      "id": "PL-CLM-01",
+      "label": "Two identical invoices prove collusion.",
+      "text": "Two identical invoices prove collusion.",
+      "warning": "Template similarity is not proof of control or coordination.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PL-OBS-02",
+        "PL-OBS-03"
+      ]
+    },
+    {
+      "id": "PL-CLM-02",
+      "label": "Both bidders operate from the same company headquarters.",
+      "text": "Both bidders operate from the same company headquarters.",
+      "warning": "The address is a shared company-service office.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PL-OBS-04"
+      ]
+    },
+    {
+      "id": "PL-CLM-03",
+      "label": "Project PL-471 received funds.",
+      "text": "Project PL-471 received funds.",
+      "warning": "Original paper identifies project PL-417.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "PL-OBS-05"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "PL-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "PL-EVD-01",
+      "target": "PL-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PL-EVD-02",
+      "target": "PL-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PL-SRC-03",
+      "target": "PL-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "PL-EVD-03",
+      "target": "PL-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PL-EVD-04",
+      "target": "PL-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "PL-EVD-05",
+      "target": "PL-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PL-OBS-01",
+      "target": "PL-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PL-OBS-01",
+      "target": "PL-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "PL-OBS-01",
+      "target": "PL-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PL-OBS-02",
+      "target": "PL-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PL-OBS-02",
+      "target": "PL-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "PL-OBS-02",
+      "target": "PL-PER-01",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PL-OBS-03",
+      "target": "PL-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PL-OBS-03",
+      "target": "PL-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PL-OBS-04",
+      "target": "PL-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PL-OBS-04",
+      "target": "PL-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "PL-OBS-05",
+      "target": "PL-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "PL-OBS-05",
+      "target": "PL-PLC-05",
+      "type": "AT"
+    },
+    {
+      "source": "PL-OBS-05",
+      "target": "PL-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PL-CLM-01",
+      "target": "PL-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PL-CLM-01",
+      "target": "PL-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PL-CLM-02",
+      "target": "PL-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-PL",
+      "target": "PL-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "PL-CLM-03",
+      "target": "PL-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "PL-RUN-01",
+      "target": "PL-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "The copy of the invoice was counted twice. Address overlap is a lead rather than proof. The OCR swapped 417/471, risking linkage to the wrong contract. The strongest next step is primary invoice verification, not an allegation.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

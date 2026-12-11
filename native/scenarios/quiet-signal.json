@@ -1,0 +1,495 @@
+{
+  "id": "CASE-QS",
+  "slug": "quiet-signal",
+  "title": "The Quiet Signal",
+  "category": "Investigative source review",
+  "accent": "#C2B4FA",
+  "risk": "Source protection · fictional",
+  "setting": "Fictional Lakeside newsroom · anonymous documents",
+  "subject": "Investigating a reported utility outage with source-protection rules",
+  "synopsis": "An anonymous tip claims a water pump was shut down at 03:00. Public telemetry instead shows maintenance from 03:20, and a screenshot posted by a second account is the same image with the header removed. A third report contains a mistaken UTC conversion.",
+  "opening": "A reporter must compare technical evidence without disclosing the anonymous source identity or publishing speculation about the utility staff.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Anonymous tip A",
+      "quote": "I heard the pumps stop around three; I cannot say which pump.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Public monitor",
+      "quote": "The published dashboard logs maintenance at 03:20 local time.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Reporter",
+      "quote": "I copied 01:20Z into my notes as 01:20 local. I should have converted it.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "QS-PER-01",
+      "label": "Anonymous tip A",
+      "role": "source/witness",
+      "quote": "I heard the pumps stop around three; I cannot say which pump."
+    },
+    {
+      "id": "QS-PER-02",
+      "label": "Public monitor",
+      "role": "source/witness",
+      "quote": "The published dashboard logs maintenance at 03:20 local time."
+    },
+    {
+      "id": "QS-PER-03",
+      "label": "Reporter",
+      "role": "source/witness",
+      "quote": "I copied 01:20Z into my notes as 01:20 local. I should have converted it."
+    }
+  ],
+  "places": [
+    {
+      "id": "QS-PLC-01",
+      "label": "General utility zone",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "QS-PLC-02",
+      "label": "Service dashboard",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "QS-PLC-03",
+      "label": "Public forum",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "QS-PLC-04",
+      "label": "Newsroom",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "QS-PLC-05",
+      "label": "Public bulletin",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "QS-SRC-01",
+      "label": "Protected anonymous note",
+      "kind": "confidential interview",
+      "locator": "synthetic://quiet-signal/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "QS-SRC-02",
+      "label": "Public maintenance dashboard",
+      "kind": "official notice",
+      "locator": "synthetic://quiet-signal/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "QS-SRC-03",
+      "label": "Crop of public dashboard",
+      "kind": "repost",
+      "locator": "synthetic://quiet-signal/source/3",
+      "origin_id": "QS-SRC-02",
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "QS-SRC-04",
+      "label": "UTC transcription note",
+      "kind": "derived note",
+      "locator": "synthetic://quiet-signal/source/4",
+      "origin_id": "QS-SRC-02",
+      "recorded_at": "2026-11-10T08:00:00Z"
+    },
+    {
+      "id": "QS-SRC-05",
+      "label": "Service status bulletin",
+      "kind": "official notice",
+      "locator": "synthetic://quiet-signal/source/5",
+      "origin_id": null,
+      "recorded_at": "2026-11-10T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "QS-EVD-01",
+      "label": "Protected anonymous note — attached excerpt",
+      "kind": "confidential interview",
+      "excerpt": "I heard the pumps stop around three; I cannot say which pump.",
+      "source_id": "QS-SRC-01",
+      "sha256": "b1d6a9aa9728c569e2b1a7a84caae3c00fd890210fc281f18911d87b8aeaa074",
+      "synthetic": true
+    },
+    {
+      "id": "QS-EVD-02",
+      "label": "Public maintenance dashboard — attached excerpt",
+      "kind": "official notice",
+      "excerpt": "The published dashboard logs maintenance at 03:20 local time.",
+      "source_id": "QS-SRC-02",
+      "sha256": "b90e638caa50a48e5b0fc91ae21be38db09854a7cee22cd99358c2c9ab07d73c",
+      "synthetic": true
+    },
+    {
+      "id": "QS-EVD-03",
+      "label": "Crop of public dashboard — attached excerpt",
+      "kind": "repost",
+      "excerpt": "I copied 01:20Z into my notes as 01:20 local. I should have converted it.",
+      "source_id": "QS-SRC-03",
+      "sha256": "98a66a990dd9478b7e52a17ccad1e1416b0dacabe0cbcbffd5d4b73d7700504c",
+      "synthetic": true
+    },
+    {
+      "id": "QS-EVD-04",
+      "label": "UTC transcription note — attached excerpt",
+      "kind": "derived note",
+      "excerpt": "I heard the pumps stop around three; I cannot say which pump.",
+      "source_id": "QS-SRC-04",
+      "sha256": "5747aa9c68c13e9d1aed9165ad854e30d582302800cc52800289b0269fee8d42",
+      "synthetic": true
+    },
+    {
+      "id": "QS-EVD-05",
+      "label": "Service status bulletin — attached excerpt",
+      "kind": "official notice",
+      "excerpt": "The published dashboard logs maintenance at 03:20 local time.",
+      "source_id": "QS-SRC-05",
+      "sha256": "2c8594e81332386a10e55b3024b84b97b39cfa47405a0eebbca5eba90dabd62d",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "QS-OBS-01",
+      "label": "Tip reports loss of pump sound",
+      "description": "Tip reports loss of pump sound",
+      "observed_at": "2026-11-10T03:00:00Z",
+      "reported_at": "2026-11-10T04:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Anonymous source",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "QS-EVD-01"
+      ],
+      "place_id": "QS-PLC-01"
+    },
+    {
+      "id": "QS-OBS-02",
+      "label": "Public service shows maintenance",
+      "description": "Public service shows maintenance",
+      "observed_at": "2026-11-10T03:20:00Z",
+      "reported_at": "2026-11-10T04:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Telemetry",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "QS-EVD-02"
+      ],
+      "place_id": "QS-PLC-02"
+    },
+    {
+      "id": "QS-OBS-03",
+      "label": "Anonymous screenshot repost with cropped header",
+      "description": "Anonymous screenshot repost with cropped header",
+      "observed_at": "2026-11-10T03:22:00Z",
+      "reported_at": "2026-11-10T04:22:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Second account",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "QS-EVD-03"
+      ],
+      "place_id": "QS-PLC-03"
+    },
+    {
+      "id": "QS-OBS-04",
+      "label": "Reporter UTC note entered as local time",
+      "description": "Reporter UTC note entered as local time",
+      "observed_at": "2026-11-10T01:20:00Z",
+      "reported_at": "2026-11-10T02:20:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Reporter",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "QS-EVD-04"
+      ],
+      "place_id": "QS-PLC-04"
+    },
+    {
+      "id": "QS-OBS-05",
+      "label": "Service restoration bulletin",
+      "description": "Service restoration bulletin",
+      "observed_at": "2026-11-10T04:00:00Z",
+      "reported_at": "2026-11-10T05:00:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Utility notice",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "QS-EVD-05"
+      ],
+      "place_id": "QS-PLC-05"
+    }
+  ],
+  "claims": [
+    {
+      "id": "QS-CLM-01",
+      "label": "Two tipsters independently prove a secret shutdown.",
+      "text": "Two tipsters independently prove a secret shutdown.",
+      "warning": "One post is a copy of public telemetry, not an independent tip.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "QS-OBS-01",
+        "QS-OBS-02",
+        "QS-OBS-03"
+      ]
+    },
+    {
+      "id": "QS-CLM-02",
+      "label": "Maintenance occurred at 01:20 local.",
+      "text": "Maintenance occurred at 01:20 local.",
+      "warning": "01:20Z was recorded without conversion.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "QS-OBS-02",
+        "QS-OBS-04"
+      ]
+    },
+    {
+      "id": "QS-CLM-03",
+      "label": "Utility staff deliberately caused outage.",
+      "text": "Utility staff deliberately caused outage.",
+      "warning": "There is no evidence for intent.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "QS-OBS-01",
+        "QS-OBS-02",
+        "QS-OBS-05"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "QS-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "QS-EVD-01",
+      "target": "QS-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "QS-EVD-02",
+      "target": "QS-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "QS-SRC-03",
+      "target": "QS-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "QS-EVD-03",
+      "target": "QS-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "QS-SRC-04",
+      "target": "QS-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "QS-EVD-04",
+      "target": "QS-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "QS-EVD-05",
+      "target": "QS-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "QS-OBS-01",
+      "target": "QS-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "QS-OBS-01",
+      "target": "QS-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "QS-OBS-02",
+      "target": "QS-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "QS-OBS-02",
+      "target": "QS-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "QS-OBS-03",
+      "target": "QS-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "QS-OBS-03",
+      "target": "QS-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "QS-OBS-04",
+      "target": "QS-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "QS-OBS-04",
+      "target": "QS-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "QS-OBS-04",
+      "target": "QS-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "QS-OBS-05",
+      "target": "QS-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "QS-OBS-05",
+      "target": "QS-PLC-05",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "QS-CLM-01",
+      "target": "QS-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-CLM-01",
+      "target": "QS-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-CLM-01",
+      "target": "QS-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "QS-CLM-02",
+      "target": "QS-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-CLM-02",
+      "target": "QS-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-QS",
+      "target": "QS-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "QS-CLM-03",
+      "target": "QS-OBS-01",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-CLM-03",
+      "target": "QS-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-CLM-03",
+      "target": "QS-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "QS-RUN-01",
+      "target": "QS-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "The apparent anonymous corroboration is a crop of the public dashboard; reporter time-base error creates a second false inconsistency. Evidence supports maintenance but not intent.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}

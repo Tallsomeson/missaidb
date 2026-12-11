@@ -1,0 +1,489 @@
+{
+  "id": "CASE-HA",
+  "slug": "harbour-ash",
+  "title": "Harbour Ash",
+  "category": "Emergency reporting",
+  "accent": "#8BD3C7",
+  "risk": "Emergency timeline · fictional",
+  "setting": "Fictional Port Ash · storm evacuation",
+  "subject": "Conflicting ferry manifest and evacuation observations",
+  "synopsis": "Witnesses disagree whether the last ferry departed before the siren. A video uploaded at 21:10 was filmed at 20:35, and a newspaper photo uses the same frame. The passenger manifest counts issued tickets, not boarded passengers.",
+  "opening": "Emergency volunteers need a careful record of what was observed and what remains unverified. An apparent three-source confirmation of a departure time collapses once the video origin and upload timestamps are separated.",
+  "synthetic": true,
+  "witness_statements": [
+    {
+      "name": "Bela",
+      "quote": "I saw the vessel at the west pier after the siren. I cannot say whether it was departing or turning around.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Chen",
+      "quote": "The video I posted at nine ten was recorded before the power went off. My upload time is not the filming time.",
+      "notes": "Statement is not independently verified"
+    },
+    {
+      "name": "Davi",
+      "quote": "Our ticket count includes people who never boarded when the line closed.",
+      "notes": "Statement is not independently verified"
+    }
+  ],
+  "persons": [
+    {
+      "id": "HA-PER-01",
+      "label": "Bela",
+      "role": "source/witness",
+      "quote": "I saw the vessel at the west pier after the siren. I cannot say whether it was departing or turning around."
+    },
+    {
+      "id": "HA-PER-02",
+      "label": "Chen",
+      "role": "source/witness",
+      "quote": "The video I posted at nine ten was recorded before the power went off. My upload time is not the filming time."
+    },
+    {
+      "id": "HA-PER-03",
+      "label": "Davi",
+      "role": "source/witness",
+      "quote": "Our ticket count includes people who never boarded when the line closed."
+    }
+  ],
+  "places": [
+    {
+      "id": "HA-PLC-01",
+      "label": "Signal tower",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "HA-PLC-02",
+      "label": "West pier",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "HA-PLC-03",
+      "label": "Media desk",
+      "precision": "fictional approximate area"
+    },
+    {
+      "id": "HA-PLC-04",
+      "label": "Terminal office",
+      "precision": "fictional approximate area"
+    }
+  ],
+  "sources": [
+    {
+      "id": "HA-SRC-01",
+      "label": "Siren control-room ledger",
+      "kind": "primary log",
+      "locator": "synthetic://harbour-ash/source/1",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "HA-SRC-02",
+      "label": "Original video from Chen",
+      "kind": "original media",
+      "locator": "synthetic://harbour-ash/source/2",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "HA-SRC-03",
+      "label": "Social mirror of Chen clip",
+      "kind": "repost",
+      "locator": "synthetic://harbour-ash/source/3",
+      "origin_id": "HA-SRC-02",
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "HA-SRC-04",
+      "label": "Ticket issue register",
+      "kind": "primary document",
+      "locator": "synthetic://harbour-ash/source/4",
+      "origin_id": null,
+      "recorded_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "HA-SRC-05",
+      "label": "Newspaper image of same frame",
+      "kind": "repost",
+      "locator": "synthetic://harbour-ash/source/5",
+      "origin_id": "HA-SRC-03",
+      "recorded_at": "2026-11-21T08:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "HA-EVD-01",
+      "label": "Siren control-room ledger — attached excerpt",
+      "kind": "primary log",
+      "excerpt": "I saw the vessel at the west pier after the siren. I cannot say whether it was departing or turning around.",
+      "source_id": "HA-SRC-01",
+      "sha256": "789cbf983cc710d13902f662c60a7bca0a89bcfbf8fb8f2e1499bd650ea7ae5b",
+      "synthetic": true
+    },
+    {
+      "id": "HA-EVD-02",
+      "label": "Original video from Chen — attached excerpt",
+      "kind": "original media",
+      "excerpt": "The video I posted at nine ten was recorded before the power went off. My upload time is not the filming time.",
+      "source_id": "HA-SRC-02",
+      "sha256": "a2b5fb93432c1a1d64121a2bf1892db151d17ae4da12bbcb0a75767d6f84adb8",
+      "synthetic": true
+    },
+    {
+      "id": "HA-EVD-03",
+      "label": "Social mirror of Chen clip — attached excerpt",
+      "kind": "repost",
+      "excerpt": "Our ticket count includes people who never boarded when the line closed.",
+      "source_id": "HA-SRC-03",
+      "sha256": "aac4260b8893ead0048bdac93fddb2322fd1e8ed7c4420f091905ddbf32c2046",
+      "synthetic": true
+    },
+    {
+      "id": "HA-EVD-04",
+      "label": "Ticket issue register — attached excerpt",
+      "kind": "primary document",
+      "excerpt": "I saw the vessel at the west pier after the siren. I cannot say whether it was departing or turning around.",
+      "source_id": "HA-SRC-04",
+      "sha256": "0c2fba25ceabb24645d8138b382b0d9590f8274fd774d8041cb1c71efe60b198",
+      "synthetic": true
+    },
+    {
+      "id": "HA-EVD-05",
+      "label": "Newspaper image of same frame — attached excerpt",
+      "kind": "repost",
+      "excerpt": "The video I posted at nine ten was recorded before the power went off. My upload time is not the filming time.",
+      "source_id": "HA-SRC-05",
+      "sha256": "29306deeca9a2515a7f97af2e63e773e6361e14c5d819cb42cd92fc766b340a2",
+      "synthetic": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "HA-OBS-01",
+      "label": "Siren activation in control-room entry",
+      "description": "Siren activation in control-room entry",
+      "observed_at": "2026-11-21T20:24:00Z",
+      "reported_at": "2026-11-21T21:24:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Log",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "HA-EVD-01"
+      ],
+      "place_id": "HA-PLC-01"
+    },
+    {
+      "id": "HA-OBS-02",
+      "label": "Ferry maneuver captured on video",
+      "description": "Ferry maneuver captured on video",
+      "observed_at": "2026-11-21T20:35:00Z",
+      "reported_at": "2026-11-21T21:35:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Chen",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "HA-EVD-02"
+      ],
+      "place_id": "HA-PLC-02"
+    },
+    {
+      "id": "HA-OBS-03",
+      "label": "Video posted with later publication time",
+      "description": "Video posted with later publication time",
+      "observed_at": "2026-11-21T21:10:00Z",
+      "reported_at": "2026-11-21T22:10:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Platform",
+      "review_status": "UNREVIEWED",
+      "evidence_ids": [
+        "HA-EVD-03"
+      ],
+      "place_id": "HA-PLC-03"
+    },
+    {
+      "id": "HA-OBS-04",
+      "label": "Ferry listed with ticket count 62",
+      "description": "Ferry listed with ticket count 62",
+      "observed_at": "2026-11-21T20:40:00Z",
+      "reported_at": "2026-11-21T21:40:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "Davi",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "HA-EVD-04"
+      ],
+      "place_id": "HA-PLC-04"
+    },
+    {
+      "id": "HA-OBS-05",
+      "label": "Newspaper still copied from posted clip",
+      "description": "Newspaper still copied from posted clip",
+      "observed_at": "2026-11-21T21:12:00Z",
+      "reported_at": "2026-11-21T22:12:00Z",
+      "time_basis": "witness-reported; may require correction",
+      "witness": "News desk",
+      "review_status": "RECORDED",
+      "evidence_ids": [
+        "HA-EVD-05"
+      ],
+      "place_id": "HA-PLC-03"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HA-CLM-01",
+      "label": "The ferry departed at 21:10.",
+      "text": "The ferry departed at 21:10.",
+      "warning": "21:10 was a publication time, not capture time.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "HA-OBS-02",
+        "HA-OBS-03",
+        "HA-OBS-05"
+      ]
+    },
+    {
+      "id": "HA-CLM-02",
+      "label": "62 passengers boarded.",
+      "text": "62 passengers boarded.",
+      "warning": "A ticket count is not a boarding count.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "HA-OBS-04"
+      ]
+    },
+    {
+      "id": "HA-CLM-03",
+      "label": "Three independent sources captured the departure.",
+      "text": "Three independent sources captured the departure.",
+      "warning": "The media reports inherit one original video.",
+      "status": "UNREVIEWED",
+      "observation_ids": [
+        "HA-OBS-02",
+        "HA-OBS-03",
+        "HA-OBS-05"
+      ]
+    }
+  ],
+  "agent_runs": [
+    {
+      "id": "HA-RUN-01",
+      "label": "Fixture extraction · transparent synthetic demonstration",
+      "agent": "deterministic-intake-v1",
+      "status": "PROPOSED",
+      "model": "none",
+      "warning": "No model was called; this run records an initial fixture proposal."
+    }
+  ],
+  "reviews": [],
+  "edges": [
+    {
+      "source": "HA-EVD-01",
+      "target": "HA-SRC-01",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "HA-EVD-02",
+      "target": "HA-SRC-02",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "HA-SRC-03",
+      "target": "HA-SRC-02",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "HA-EVD-03",
+      "target": "HA-SRC-03",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "HA-EVD-04",
+      "target": "HA-SRC-04",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "HA-SRC-05",
+      "target": "HA-SRC-03",
+      "type": "REPOSTED_FROM"
+    },
+    {
+      "source": "HA-EVD-05",
+      "target": "HA-SRC-05",
+      "type": "RETRIEVED_FROM"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-OBS-01",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "HA-OBS-01",
+      "target": "HA-EVD-01",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "HA-OBS-01",
+      "target": "HA-PLC-01",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-OBS-02",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "HA-OBS-02",
+      "target": "HA-EVD-02",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "HA-OBS-02",
+      "target": "HA-PLC-02",
+      "type": "AT"
+    },
+    {
+      "source": "HA-OBS-02",
+      "target": "HA-PER-02",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-OBS-03",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "HA-OBS-03",
+      "target": "HA-EVD-03",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "HA-OBS-03",
+      "target": "HA-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-OBS-04",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "HA-OBS-04",
+      "target": "HA-EVD-04",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "HA-OBS-04",
+      "target": "HA-PLC-04",
+      "type": "AT"
+    },
+    {
+      "source": "HA-OBS-04",
+      "target": "HA-PER-03",
+      "type": "REPORTED_BY"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-OBS-05",
+      "type": "HAS_OBSERVATION"
+    },
+    {
+      "source": "HA-OBS-05",
+      "target": "HA-EVD-05",
+      "type": "SUPPORTED_BY"
+    },
+    {
+      "source": "HA-OBS-05",
+      "target": "HA-PLC-03",
+      "type": "AT"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-CLM-01",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "HA-CLM-01",
+      "target": "HA-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "HA-CLM-01",
+      "target": "HA-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "HA-CLM-01",
+      "target": "HA-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-CLM-02",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "HA-CLM-02",
+      "target": "HA-OBS-04",
+      "type": "ABOUT"
+    },
+    {
+      "source": "CASE-HA",
+      "target": "HA-CLM-03",
+      "type": "HAS_CLAIM"
+    },
+    {
+      "source": "HA-CLM-03",
+      "target": "HA-OBS-02",
+      "type": "ABOUT"
+    },
+    {
+      "source": "HA-CLM-03",
+      "target": "HA-OBS-03",
+      "type": "ABOUT"
+    },
+    {
+      "source": "HA-CLM-03",
+      "target": "HA-OBS-05",
+      "type": "ABOUT"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-EVD-01",
+      "type": "READ"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-EVD-02",
+      "type": "READ"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-EVD-03",
+      "type": "READ"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-CLM-01",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-CLM-02",
+      "type": "PROPOSED"
+    },
+    {
+      "source": "HA-RUN-01",
+      "target": "HA-CLM-03",
+      "type": "PROPOSED"
+    }
+  ],
+  "expected_reveal": "Two derivative video posts trace back to Chen’s single original recording. Publication time differs from filming time. Tickets issued cannot establish passenger count, and a vessel maneuver does not prove departure.",
+  "investigation_prompts": [
+    "Which observations are supported by independent original sources?",
+    "What apparent contradictions could result from copying, timestamps, or ambiguous descriptions?",
+    "Which claims lack support, and what would a reviewer need to verify?"
+  ],
+  "case_status": "TRAINING / SYNTHETIC"
+}
